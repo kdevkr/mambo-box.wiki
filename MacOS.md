@@ -1,0 +1,23 @@
+## Tools
+- [Keka](https://www.keka.io) : File Archiver
+- [Helm](https://github.com/thunkli/Helm) : Hosts Manager
+- [iTerm2](https://www.iterm2.com/) : Terminal Emulator
+  - [iTerm Color Schemes](https://github.com/mbadolato/iTerm2-Color-Schemes)
+
+## Homebrew : Package Manager for MacOS
+
+```bash Bash
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+brew --version
+Homebrew 2.4.8
+Homebrew/homebrew-core (git revision 9232b; last commit 2020-07-24)
+```
+
+## Powerline Fonts
+```bash Bash
+git clone https://github.com/powerline/fonts.git --depth=1
+cd fonts
+./install.sh
+cd ..
+rm -rf fonts
+```
