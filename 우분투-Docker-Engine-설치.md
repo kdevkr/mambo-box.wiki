@@ -33,8 +33,8 @@ containerd.io
 > sudo curl -L "https://github.com/docker/compose/releases/download/1.27.4/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
 > sudo chmod +x /usr/local/bin/docker-compose
 > docker-compose version
-docker-compose version 1.17.1, build unknown
-docker-py version: 2.5.1
-CPython version: 2.7.17
-OpenSSL version: OpenSSL 1.1.1  11 Sep 2018
+docker-compose version 1.27.4, build 40524192
+docker-py version: 4.3.1
+CPython version: 3.7.7
+OpenSSL version: OpenSSL 1.1.0l  10 Sep 2019
 ```
