@@ -30,6 +30,8 @@ containerd.io
 
 ## 도커 컴포즈 설치
 ```zsh
+> sudo curl -L "https://github.com/docker/compose/releases/download/1.27.4/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
+> sudo chmod +x /usr/local/bin/docker-compose
 > docker-compose version
 docker-compose version 1.17.1, build unknown
 docker-py version: 2.5.1
