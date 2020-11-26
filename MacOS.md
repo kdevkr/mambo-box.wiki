@@ -33,3 +33,12 @@ Enter OPTION(S) : 158
 Theme: Solarized Dark
 •••••••• ••••••••
 ```
+
+### Oh My Zsh Theme
+> https://github.com/romkatv/powerlevel10k
+```sh
+git clone https://github.com/romkatv/powerlevel10k.git $ZSH_CUSTOM/themes/powerlevel10k
+vi ~/.zshrc
+ZSH_THEME="powerlevel10k/powerlevel10k"
+```
+
