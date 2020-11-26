@@ -21,3 +21,15 @@ cd fonts
 cd ..
 rm -rf fonts
 ```
+
+## Iterm2
+### Color Scheme
+> https://github.com/Mayccoll/Gogh
+```sh
+bash -c  "$(curl -sLo- https://git.io/vQgMr)"
+...
+Enter OPTION(S) : 158
+
+Theme: Solarized Dark
+•••••••• ••••••••
+```
