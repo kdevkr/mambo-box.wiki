@@ -42,3 +42,7 @@ vi ~/.zshrc
 ZSH_THEME="powerlevel10k/powerlevel10k"
 ```
 
+### Mouse Speed Scaling
+```sh
+defaults write .GlobalPreferences com.apple.mouse.scaling 6
+```
