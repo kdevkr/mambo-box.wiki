@@ -1,3 +1,4 @@
+```java
 public class SmsTests {
 
     public static void main(String[] args) {
@@ -25,3 +26,4 @@ public class SmsTests {
         }
     }
 }
+```
