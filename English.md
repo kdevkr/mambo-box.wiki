@@ -17,6 +17,7 @@
 `Thank you very much for your attention` : 들어주셔서 감사합니다..  
 `You look good today` : 오늘 좋아보이네요.  
 `I don't think it's possible within the deadline and I need to review the details.` : 기한 내에는 불가능할 것 같고 자세한 내용을 검토해보아야 합니다.  
+`Could you check issue #1978?` : 이슈 1978번 확인해주실래요?  
 
 
 
