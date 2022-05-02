@@ -14,8 +14,9 @@
 `Just a reminder` : 혹시 몰라서 다시 말씀드리지만,  
 `What I'm going to talk about today is...` : 오늘 제가 이야기할 내용은요...  
 `I would like to talk about...` : ~에 대해서 이야기하고자 합니다.  
-`Thank you very much for your attention` : 들어주셔서 감사합니다.. 
-`You look good today` : 오늘 좋아보이네요.
+`Thank you very much for your attention` : 들어주셔서 감사합니다..  
+`You look good today` : 오늘 좋아보이네요.  
+`I don't think it's possible within the deadline and I need to review the details.` : 기한 내에는 불가능할 것 같고 자세한 내용을 검토해보아야 합니다.  
 
 
 
