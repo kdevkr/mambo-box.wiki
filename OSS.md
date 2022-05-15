@@ -1,3 +1,9 @@
+## 저장소
+- [PostgreSQL](https://www.postgresql.org/)
+- [SQLite](https://www.sqlite.org/index.html)
+- [InfluxDB](https://www.influxdata.com/)
+- [QuestDB](https://questdb.io/)
+
 ## 프록시
 - [HAProxy](https://www.haproxy.org/)
 - [Nginx](https://nginx.org/)
