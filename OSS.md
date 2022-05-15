@@ -3,6 +3,9 @@
 - [SQLite](https://www.sqlite.org/index.html)
 - [InfluxDB](https://www.influxdata.com/)
 - [QuestDB](https://questdb.io/)
+- [Elasticsearch](https://www.elastic.co/kr/elasticsearch/)
+- [Redis](https://redis.io/)
+- [Cassandra](https://cassandra.apache.org/_/index.html)
 
 ## 프록시
 - [HAProxy](https://www.haproxy.org/)
