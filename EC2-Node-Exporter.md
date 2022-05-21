@@ -3,7 +3,7 @@
 wget https://github.com/prometheus/node_exporter/releases/download/v1.3.1/node_exporter-1.3.1.linux-arm64.tar.gz
 tar zxvf node_exporter-1.3.1.linux-arm64.tar.gz
 sudo cp node_exporter-1.3.1.linux-arm64/node_exporter /usr/local/bin/
-sudo useradd -m -s /bin/false node_exporter
+sudo useradd -M -r -s /bin/false node_exporter
 sudo chown node_exporter:node_exporter /usr/local/bin/node_exporter
 
 sudo tee /etc/systemd/system/node_exporter.service <<"EOF"
