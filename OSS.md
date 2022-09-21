@@ -48,3 +48,30 @@
 - [Jaeger](https://www.jaegertracing.io/)
 - [Zipkin](https://zipkin.io/)
 - [Sentry](https://sentry.io/)
+
+## 아이콘
+- [Humbleicons](https://humbleicons.com/)
+- [Emoji Cloud](https://alohe.github.io/emojicloud/)
+- [Heroicons](https://heroicons.com/)
+
+## 폰트
+- [114 Programming Fonts](https://programmingfonts.tumblr.com/)
+- [SYSTEM FONT STACK](https://systemfontstack.com/)
+- [Weather Icons](https://erikflowers.github.io/weather-icons/)
+- [Simple Icons](https://simpleicons.org/)
+- [Fluent Icons](https://fluenticons.co/)
+- [Iconduck](https://iconduck.com/)
+- [SNOWEN](https://www.snoweb-svg.com/)
+
+## 원격
+- [RustDesk](https://rustdesk.com/)
+
+## CLI
+- [Modern Unix](https://github.com/ibraheemdev/modern-unix)
+- [pls](https://dhruvkb.github.io/pls/)
+- [wrk](https://github.com/wg/wrk)
+- [Viddy](https://github.com/sachaos/viddy)
+- [exa](https://github.com/ogham/exa)
+
+
+
