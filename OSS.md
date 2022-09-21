@@ -62,7 +62,8 @@
 - [Simple Icons](https://simpleicons.org/)
 - [Fluent Icons](https://fluenticons.co/)
 - [Iconduck](https://iconduck.com/)
-- [SNOWEN](https://www.snoweb-svg.com/)
+- [SNOWEB](https://www.snoweb-svg.com/)
+- [Merd Fonts](https://www.nerdfonts.com/)
 
 ## 원격
 - [RustDesk](https://rustdesk.com/)
