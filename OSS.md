@@ -55,6 +55,7 @@
 - [Heroicons](https://heroicons.com/)
 
 ## 폰트
+- [Dev Fonts](https://devfonts.gafi.dev/)
 - [114 Programming Fonts](https://programmingfonts.tumblr.com/)
 - [SYSTEM FONT STACK](https://systemfontstack.com/)
 - [Weather Icons](https://erikflowers.github.io/weather-icons/)
@@ -72,6 +73,7 @@
 - [wrk](https://github.com/wg/wrk)
 - [Viddy](https://github.com/sachaos/viddy)
 - [exa](https://github.com/ogham/exa)
+- [transfer.sh](https://transfer.sh/)
 
 ## CSS
 - [normalize.css](https://github.com/necolas/normalize.css)
