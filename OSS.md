@@ -74,6 +74,8 @@
 - [Viddy](https://github.com/sachaos/viddy)
 - [exa](https://github.com/ogham/exa)
 - [transfer.sh](https://transfer.sh/)
+- [navi](https://github.com/denisidoro/navi)
+- [duf](https://github.com/muesli/duf)
 
 ## CSS
 - [normalize.css](https://github.com/necolas/normalize.css)
