@@ -53,6 +53,7 @@
 - [Humbleicons](https://humbleicons.com/)
 - [Emoji Cloud](https://alohe.github.io/emojicloud/)
 - [Heroicons](https://heroicons.com/)
+- [SVG Repo](https://www.svgrepo.com/)
 
 ## 폰트
 - [Dev Fonts](https://devfonts.gafi.dev/)
