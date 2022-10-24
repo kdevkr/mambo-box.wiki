@@ -18,6 +18,19 @@
 `You look good today` : 오늘 좋아보이네요.  
 `I don't think it's possible within the deadline and I need to review the details.` : 기한 내에는 불가능할 것 같고 자세한 내용을 검토해보아야 합니다.  
 `Could you check issue #1978?` : 이슈 1978번 확인해주실래요?  
+```shell
+# 전화하셨었네요, 무슨일이세요?
+You called, What's up?
+
+# 처음부터 완벽하려고 노력하지마세요. 문제가 있다면 고치면 됩니다.
+Don't try to be perfect from the start. If there is a problem, you can fix it.
+
+# 저도 잘 몰라서 확인해보고 알려드릴게요.
+I don't know either, so I'll check and let you know.
+
+# 원인은 예상되는데 설명을 못하겠습니다.
+The cause is expected, but I can't explain it.
+```
 
 
 
