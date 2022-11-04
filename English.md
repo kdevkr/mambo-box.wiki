@@ -1,3 +1,8 @@
+- https://github.com/dwyl/english-words
+- https://github.com/first20hours/google-10000-english
+
+#### Examples
+
 `Sorry to interrupt` : 방해해서 죄송해요.  
 `Could you update us on the project?` : 프로젝트 업데이트 사항좀 확인해줄래요?  
 `Could you clarify that?` : 좀더 명확하게 설명해주시겠어요?  
