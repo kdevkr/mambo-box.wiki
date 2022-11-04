@@ -30,6 +30,9 @@ I don't know either, so I'll check and let you know.
 
 # 원인은 예상되는데 설명을 못하겠습니다.
 The cause is expected, but I can't explain it.
+
+# 먼저 들어가보겠습니다. 내일 뵐게요.
+I'm leaving. See you tomorrow.
 ```
 
 
