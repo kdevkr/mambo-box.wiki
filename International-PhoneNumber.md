@@ -8,6 +8,9 @@
 ^\+[1-9]\d{1,14}$
 ```
 
+### Java Library
+- [google/libphonenumber](https://github.com/google/libphonenumber)
+
 ## References
 - https://www.ronaldjamesgroup.com/blog/phone-numbers-in-javascript-using-e164-libphonenumber-and-microdata. 
 - https://www.twilio.com/docs/lookup/api
