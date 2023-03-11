@@ -36,9 +36,9 @@ test {
 ```java
 package org.example;
 
+import io.undertow.Handlers;
 import io.undertow.Undertow;
 import io.undertow.UndertowLogger;
-import io.undertow.server.handlers.PathHandler;
 import io.undertow.util.Headers;
 import org.example.util.IpUtil;
 
@@ -48,13 +48,14 @@ public class Main {
     public static void main(String[] args) {
         Undertow server = Undertow.builder()
                 .addHttpListener(8080, "localhost")
-                .setHandler(new PathHandler().addExactPath("/", exchange -> {
-                    Optional<String> clientIp = IpUtil.getClientIp(exchange);
-                    UndertowLogger.REQUEST_LOGGER.info("clientIp: " + clientIp.orElseThrow());
+                .setHandler(Handlers.path()
+                        .addExactPath("/", exchange -> {
+                            Optional<String> clientIp = IpUtil.getClientIp(exchange);
+                            UndertowLogger.REQUEST_LOGGER.info("clientIp: " + clientIp.orElseThrow());
 
-                    exchange.getResponseHeaders().put(Headers.CONTENT_TYPE, "text/plain");
-                    exchange.getResponseSender().send("Hello World");
-                })).build();
+                            exchange.getResponseHeaders().put(Headers.CONTENT_TYPE, "text/plain");
+                            exchange.getResponseSender().send("Hello World");
+                        })).build();
         server.start();
     }
 }
