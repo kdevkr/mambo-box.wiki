@@ -1,1 +1,2 @@
-[kdevkr@github.io](https://kdevkr.github.io)
+- Blog: https://kdevkr.github.io/
+- Resume: https://kdevkr.github.io/about
