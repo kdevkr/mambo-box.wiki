@@ -2,6 +2,7 @@
 
 - [Google Maps 웹 서비스용 클라이언트 라이브러리](https://developers.google.com/maps/documentation/places/web-service/client-library)
 - [Geocoding API](https://developers.google.com/maps/documentation/geocoding/overview)
+- [Java Client for Google Maps Services](https://github.com/googlemaps/google-maps-services-java)
 
 ## Find location using google autocomplete api
 
