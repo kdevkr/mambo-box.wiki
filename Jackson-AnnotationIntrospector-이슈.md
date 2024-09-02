@@ -27,7 +27,8 @@ Caused by: com.jayway.jsonpath.PathNotFoundException: null
 ```
 
 #### 문제원인
-JsonPath.parse 로 반환되는 DocumentContext 의 set 함수는 key 가 존재하지 않을때 PathNotFoundException이 발생한다. jsonpath 유무를 검사하기 위해 read 함수를 사용하는 경우에도 PathNotFoundException이 발생한다.
+- JsonPath.parse 로 반환되는 DocumentContext 의 set 함수는 key 가 존재하지 않을때 PathNotFoundException이 발생한다. 
+- jsonpath 유무를 검사하기 위해 read 함수를 사용하고자하는 경우에도 PathNotFoundException이 발생한다.
 
 #### 문제해결
 DocumentContext.json() 함수로 LinkedHashMap 을 가져온 뒤 containsKey 로 존재 유무를 검사하여 set 하는 것으로 조치함
