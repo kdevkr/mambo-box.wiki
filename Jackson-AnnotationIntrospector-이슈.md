@@ -31,4 +31,6 @@ Caused by: com.jayway.jsonpath.PathNotFoundException: null
 - jsonpath 유무를 검사하기 위해 read 함수를 사용하고자하는 경우에도 PathNotFoundException이 발생한다.
 
 #### 문제해결
-DocumentContext.json() 함수로 LinkedHashMap 을 가져온 뒤 containsKey 로 존재 유무를 검사하여 set 하는 것으로 조치함
+DocumentContext.json() 함수로 LinkedHashMap 을 가져온 뒤 containsKey 로 존재 유무를 검사하여 set 하는 것으로 조치할 수 있다.
+
+> 마스킹을 무조건 하나의 패턴으로만 처리하더라... 어노테이션 필드 항목을 추가하면 데이터 종류에 따라 마스킹 전략을 달리할 수 있지 않을까?
