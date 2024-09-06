@@ -8,3 +8,4 @@ EXPLAIN (ANALYSE, FORMAT JSON) SELECT * FROM "user";
 
 - [PostgreSQL execution plan visualizer](https://explain.dalibo.com/)
 - [PostgreSQL이 사용하는 대표 Scan과 그 Cost](https://postgresql.kr/blog/pg_scan_cost.html)
+- [EXPLAIN ANALYZE vs ANALYSE](https://stackoverflow.com/a/40945476)
