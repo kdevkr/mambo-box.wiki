@@ -19,3 +19,5 @@ angus-activation.version=2.0.2
 jakarta-activation.version=2.1.3
 jakarta-mail.version=2.1.3
 ```
+
+개인적으로 gradle.properties 보다는 build.gradle 내에 하나로 포함하고 있는게 나을 것 같다.
