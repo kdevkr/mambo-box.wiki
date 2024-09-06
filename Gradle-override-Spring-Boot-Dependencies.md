@@ -1,3 +1,7 @@
+```sh
+./gradlew dependencies
+```
+
 build.gradle 또는 gradle.properties 에 선언하여 스프링 부트 의존성 버전을 변경할 수 있다.
 
 ```groovy
