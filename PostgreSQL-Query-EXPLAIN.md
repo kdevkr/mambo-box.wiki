@@ -2,8 +2,8 @@
 
 ```pgsql
 EXPLAIN SELECT * FROM "user";
-EXPLAIN ANALYSE SELECT * FROM "user";
-EXPLAIN (ANALYSE, FORMAT JSON) SELECT * FROM "user";
+EXPLAIN ANALYZE SELECT * FROM "user";
+EXPLAIN (ANALYZE, FORMAT JSON) SELECT * FROM "user";
 ```
 
 - [PostgreSQL execution plan visualizer](https://explain.dalibo.com/)
