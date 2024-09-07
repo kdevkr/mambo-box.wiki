@@ -10,3 +10,4 @@ EXPLAIN (ANALYZE, FORMAT JSON) SELECT * FROM "user";
 - [PostgreSQL이 사용하는 대표 Scan과 그 Cost](https://postgresql.kr/blog/pg_scan_cost.html)
 - [EXPLAIN ANALYZE vs ANALYSE](https://stackoverflow.com/a/40945476) (MySQL 에서도 ANALYZE 라는 키워드를 사용함)
 - [PostgreSQL SCAN Types](https://pganalyze.com/docs/explain/scan-nodes)
+- [PostgreSQL 기본 개념 및 성능 개선 노하우](https://github.com/junhkang/postgresql)
