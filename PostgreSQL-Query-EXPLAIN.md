@@ -13,3 +13,12 @@ EXPLAIN (ANALYZE, FORMAT JSON) SELECT * FROM "user";
 - [PostgreSQL 기본 개념 및 성능 개선 노하우](https://github.com/junhkang/postgresql)
 - [슬로우 쿼리에 대처하기](https://hyperconnect.github.io/2020/08/31/improve-slow-query.html)
 - [Understanding PostgreSQL EXPLAIN Output](https://github.com/orgs/supabase/discussions/22839)
+
+#### PostgreSQL Table Scan Types
+https://pganalyze.com/docs/explain/scan-nodes
+
+- Sequential Scan
+- Index Scan (with backward)
+- Index Only Scan
+- Bitmap Index Scan
+- Bitmap Heap Scan
