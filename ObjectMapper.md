@@ -7,6 +7,7 @@ Caused by: com.fasterxml.jackson.databind.exc.UnrecognizedPropertyException: Unr
 - DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES
 - spring.jackson.deserialization.fail-on-unknown-properties → 먹히지 않음 왜? 🤔
   - https://github.com/spring-projects/spring-boot/issues/33870#issuecomment-1386822021
+  - https://elvisciotti.medium.com/hibernate-6-how-to-customize-json-field-serializer-to-support-localdatetime-spring-boot-3-config-a8c5bdc1732d
 - https://www.baeldung.com/jackson-deserialize-json-unknown-properties
 - https://www.baeldung.com/spring-boot-customize-jackson-objectmapper
 
