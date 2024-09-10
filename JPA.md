@@ -120,3 +120,10 @@ Hibernate: select ur1_0.u_grp_id,ur1_0.u_id from user_rel ur1_0 where ur1_0.u_id
 Hibernate: select ur1_0.u_grp_id,ur1_0.u_id from user_rel ur1_0 where ur1_0.u_id=?
 Hibernate: select count(ue1_0.u_id) from "user" ue1_0
 ```
+```java
+@Transactional(readOnly = true)
+public interface UserEntityRepository extends JpaRepository<UserEntity, String> {
+    @Query("SELECT u FROM UserEntity u join fetch u.userRel")
+    Page<UserEntity> findAll(Pageable pageable);
+}
+```
