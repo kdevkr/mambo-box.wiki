@@ -81,6 +81,18 @@ public class UserRel {
 }
 ```
 
+### Enum 과 Field 간 변환
+
+```sh
+org.springframework.dao.DataIntegrityViolationException: Could not extract column [7] from JDBC ResultSet [Bad value for type byte : SYSTEM] [n/a]; SQL [n/a]
+...
+Caused by: org.hibernate.exception.DataException: Could not extract column [7] from JDBC ResultSet [Bad value for type byte : SYSTEM] [n/a]
+...
+Caused by: org.postgresql.util.PSQLException: Bad value for type byte : SYSTEM
+```
+
+@Enumerated(EnumType.STRING) 또는 [JPA Attribute Converter](https://www.baeldung.com/jpa-attribute-converters) 로 자바 Enum 을 DB 컬럼과 매핑할 수 있다.
+
 ### JSON 데이터 처리는?...
 [hypersistence-utils-hibernate-63](https://github.com/vladmihalcea/hypersistence-utils)
 
