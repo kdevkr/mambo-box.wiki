@@ -19,3 +19,13 @@ spring:
     username: [user]
     password: [password]
 ```
+
+### Hibernate Entity Manager 직접 호출하기
+테이블을 만들지 않고 간단한 쿼리를 호출하고 싶을때 (예, 데이터베이스 버전 조회)
+
+```java
+@PersistenceContext
+EntityManager entityManager;
+
+String version = entityManager.createQuery("SELECT version()", String.class).getSingleResult();
+```
