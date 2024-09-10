@@ -6,6 +6,7 @@ Caused by: com.fasterxml.jackson.databind.exc.UnrecognizedPropertyException: Unr
 - @JsonIgnoreProperties(ignoreUnknown = true)
 - DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES
 - spring.jackson.deserialization.fail-on-unknown-properties → 먹히지 않음 왜? 🤔
+  - https://github.com/spring-projects/spring-boot/issues/33870#issuecomment-1386822021
 - https://www.baeldung.com/jackson-deserialize-json-unknown-properties
 - https://www.baeldung.com/spring-boot-customize-jackson-objectmapper
 
