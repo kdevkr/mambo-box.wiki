@@ -1,6 +1,5 @@
 #### Week of month and Day of week
 
-
 https://kdbfaq.com/how-do-i-get-the-day-of-the-week/
 
 - dow, 일요일(0) 부터
@@ -17,7 +16,7 @@ https://kdbfaq.com/how-do-i-get-the-day-of-the-week/
 #### KDB+
 
 ```q
-.t.getWeekOfMonth:{
+weekOfMonth:{
   start:`date$`month$x;
   end:`date$.Q.addmonths[start;1] - 1D00:00;
   
@@ -25,4 +24,5 @@ https://kdbfaq.com/how-do-i-get-the-day-of-the-week/
   week:1!flip {`start_date`end_date!(`week$x;6 + `week$x)} dates;
   week:(0#week) upsert week;
   week}
+weekOfMonth .z.d
 ```
