@@ -1,0 +1,15 @@
+#### DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES
+```sh
+Caused by: com.fasterxml.jackson.databind.exc.UnrecognizedPropertyException: Unrecognized field "mfa_secretkey" (class com.example.jpa.UserEntity$Metadata), not marked as ignorable (2 known properties: "status", "alarmInterval"])
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1, column: 40] (through reference chain: com.example.jpa.UserEntity$Metadata["mfa_secretkey"])
+```
+- @JsonIgnoreProperties(ignoreUnknown = true)
+- DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES
+- spring.jackson.deserialization.fail-on-unknown-properties
+- https://www.baeldung.com/jackson-deserialize-json-unknown-properties
+
+#### OffsetDateTime Serializer
+Jackson 에서 자바 8 Date/Time API에 대해서 처리하기 위해서는 JSR-310 모듈이 필요하다.
+
+- JavaTimeModule: https://mvnrepository.com/artifact/com.fasterxml.jackson.datatype/jackson-datatype-jsr310/2.17.2
+- Spring Boot 3 에서는 JSON 스타터에서 기본적으로 JSR-310 의존성을 가지고 있다.
