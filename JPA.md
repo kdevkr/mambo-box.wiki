@@ -106,7 +106,7 @@ EntityManager 또는 JdbcTemplate 로 프로시저 콜 호출하기...
 
 신입 개발자 이력서에서 쉽게 볼 수 있던... JOIN 을 수행하지 않고 조회 목록에 대한 개수 만큼 개별 조회를 수행하는 과정, JPQL 로 Fetch Join을 수행해야 한다?
 
-```
+```sh
 Hibernate: select ue1_0.u_id,ue1_0.created,ue1_0.del,ue1_0.id,ue1_0.language,ue1_0.last_login_time,ue1_0.name,ue1_0.time_zone,ue1_0.type from "user" ue1_0 offset ? rows fetch first ? rows only
 Hibernate: select ur1_0.u_grp_id,ur1_0.u_id from user_rel ur1_0 where ur1_0.u_id=?
 Hibernate: select ur1_0.u_grp_id,ur1_0.u_id from user_rel ur1_0 where ur1_0.u_id=?
@@ -126,4 +126,8 @@ public interface UserEntityRepository extends JpaRepository<UserEntity, String> 
     @Query("SELECT u FROM UserEntity u join fetch u.userRel")
     Page<UserEntity> findAll(Pageable pageable);
 }
+```
+```sh
+Hibernate: select ue1_0.u_id,ue1_0.created,ue1_0.del,ue1_0.id,ue1_0.language,ue1_0.last_login_time,ue1_0.name,ue1_0.time_zone,ue1_0.type,ur1_0.u_grp_id,ur1_0.u_id from "user" ue1_0 join user_rel ur1_0 on ur1_0.u_id=ue1_0.u_id fetch first ? rows only
+Hibernate: select count(ue1_0.u_id) from "user" ue1_0 join user_rel ur1_0 on ur1_0.u_id=ue1_0.u_id
 ```
