@@ -5,8 +5,9 @@ Caused by: com.fasterxml.jackson.databind.exc.UnrecognizedPropertyException: Unr
 ```
 - @JsonIgnoreProperties(ignoreUnknown = true)
 - DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES
-- spring.jackson.deserialization.fail-on-unknown-properties
+- spring.jackson.deserialization.fail-on-unknown-properties → 먹히지 않음 왜? 🤔
 - https://www.baeldung.com/jackson-deserialize-json-unknown-properties
+- https://www.baeldung.com/spring-boot-customize-jackson-objectmapper
 
 #### OffsetDateTime Serializer
 Jackson 에서 자바 8 Date/Time API에 대해서 처리하기 위해서는 JSR-310 모듈이 필요하다.
