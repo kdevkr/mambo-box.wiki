@@ -29,3 +29,54 @@ EntityManager entityManager;
 
 String version = entityManager.createQuery("SELECT version()", String.class).getSingleResult();
 ```
+
+### 단일 컬럼을 매핑해서 가져올 방법은 없다!
+
+사용자에 대한 테넌트 아이디(u_grp_id)를 함께 가져오고 싶을 때 참조 테이블에 대한 조인 패치를 위해서는 엔터티로 관리되어야함
+
+```java
+@Data
+@Entity
+@Table(name = "\"user\"")
+public class UserEntity {
+    @Id
+    @Column(name = "u_id")
+    private String uId;
+    private String id;
+    private String name;
+    private String language;
+    private String timeZone;
+    private String type;
+    private boolean del;
+
+    @JsonIgnore
+    @ManyToOne(fetch = FetchType.LAZY)
+    @JoinColumn(name = "u_id", referencedColumnName = "u_id", insertable = false, updatable = false)
+    private UserRel userRel;
+
+    public String getUGrpId() {
+        return userRel == null ? null : userRel.getUGrpId();
+    }
+}
+
+@Data
+@IdClass(UserRel.ID.class)
+@Entity
+@Table(name = "user_rel")
+public class UserRel {
+
+    @Id
+    @Column(name = "u_id")
+    private String uId;
+
+    @Id
+    @Column(name = "u_grp_id")
+    private String uGrpId;
+
+    @Data
+    public static class ID implements Serializable {
+        private String uGrpId;
+        private String uId;
+    }
+}
+```
