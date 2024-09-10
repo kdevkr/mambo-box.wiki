@@ -80,3 +80,9 @@ public class UserRel {
     }
 }
 ```
+
+### JSON 데이터 처리는?...
+[hypersistence-utils-hibernate-63](https://github.com/vladmihalcea/hypersistence-utils)
+
+### PostgreSQL의 PL/pgSQL 함수를 사용할 수 있는 방법
+EntityManager 또는 JdbcTemplate 로 프로시저 콜 호출하기...
