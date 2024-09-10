@@ -93,6 +93,9 @@ Caused by: org.postgresql.util.PSQLException: Bad value for type byte : SYSTEM
 
 @Enumerated(EnumType.STRING) 또는 [JPA Attribute Converter](https://www.baeldung.com/jpa-attribute-converters) 로 자바 Enum 을 DB 컬럼과 매핑할 수 있다.
 
+- @Enumerated(EnumType.STRING): Enum 과 데이터베이스에 저장되는 결과가 동일할 때
+- Attribue Converter: Enum 과 데이터베이스에 저장되는 값이 일치하지 않는 경우
+
 ### JSON 데이터 처리는?...
 [hypersistence-utils-hibernate-63](https://github.com/vladmihalcea/hypersistence-utils)
 
