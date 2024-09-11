@@ -153,3 +153,14 @@ Hibernate: select ue1_0.u_id,ue1_0.created,ue1_0.del,ue1_0.id,ue1_0.language,ue1
 Hibernate: select count(ue1_0.u_id) from "user" ue1_0 join user_rel ur1_0 on ur1_0.u_id=ue1_0.u_id
 ```
 
+### Instant and OffsetDateTime
+
+```java
+@JdbcType(OffsetDateTimeJdbcType.class)
+private OffsetDateTime createdAt;
+
+@JdbcType(InstantJdbcType.class)
+private Instant lastLoginTime;
+```
+
+- Timestamp with timezone 으로 만들어지며 long 은 Timestamp 컬럼이 된다.
