@@ -17,3 +17,7 @@ Jackson 에서 자바 8 Date/Time API에 대해서 처리하기 위해서는 JSR
 - JavaTimeModule: https://mvnrepository.com/artifact/com.fasterxml.jackson.datatype/jackson-datatype-jsr310/2.17.2
 - Spring Boot 3 에서는 JSON 스타터에서 기본적으로 JSR-310 의존성을 가지고 있다.
 - https://www.baeldung.com/java-jackson-offsetdatetime
+
+
+#### ObjectMapper 인스턴스 생성 시 Jackson2ObjectMapperBuilder를 사용해야하는 이유
+- jdk8, jsr310, joda, kotlin module 등 클래스패스에 존재하는 모듈을 자동으로 추가해줌
