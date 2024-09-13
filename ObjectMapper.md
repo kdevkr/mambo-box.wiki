@@ -22,4 +22,4 @@ Jackson 에서 자바 8 Date/Time API에 대해서 처리하기 위해서는 JSR
 #### ObjectMapper 인스턴스 생성 시 Jackson2ObjectMapperBuilder를 사용해야하는 이유
 - jdk8, jsr310, joda, kotlin module 등 클래스패스에 존재하는 모듈을 자동으로 추가해줌
 
-#### JsonTypeInfo, JsonCreator
+#### JsonTypeInfo, JsonSubTypes, JsonCreator
