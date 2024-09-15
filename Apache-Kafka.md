@@ -51,3 +51,11 @@ services:
 - [kafka-ui](https://github.com/provectus/kafka-ui) : Web Management UI
 
 > 대부분 wurstmeister/kafka-docker 또는 confluentinc/cp-kafka 로 Kafka 클러스러를 구성한다.
+
+## 컨플루언트 플랫폼 구성
+https://github.com/confluentinc/cp-all-in-one/blob/7.5.0-post/cp-all-in-one/docker-compose.yml
+
+- [Kafka Connect](https://docs.confluent.io/platform/current/connect/index.html)
+- [Schema Registry](https://docs.confluent.io/platform/current/schema-registry/index.html)
+- [REST Proxy](https://docs.confluent.io/platform/current/kafka-rest/index.html)
+- [Kafka Streams](https://docs.confluent.io/platform/current/streams/overview.html#kafka-streams)
