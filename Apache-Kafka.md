@@ -49,3 +49,5 @@ services:
 
 - [confluent-local](https://hub.docker.com/r/confluentinc/confluent-local) : Apache Kafka® in KRaft mode with zero configuration setup.
 - [kafka-ui](https://github.com/provectus/kafka-ui) : Web Management UI
+
+> 대부분 wurstmeister/kafka-docker 또는 confluentinc/cp-kafka 로 Kafka 클러스러를 구성한다.
