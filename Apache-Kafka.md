@@ -59,3 +59,21 @@ https://github.com/confluentinc/cp-all-in-one/blob/7.5.0-post/cp-all-in-one/dock
 - [Schema Registry](https://docs.confluent.io/platform/current/schema-registry/index.html)
 - [REST Proxy](https://docs.confluent.io/platform/current/kafka-rest/index.html)
 - [Kafka Streams](https://docs.confluent.io/platform/current/streams/overview.html#kafka-streams)
+
+## 활용 및 운영 노하우
+- [Kafka 이중화로 다양한 장애 상황 완벽 대처하기](https://www.youtube.com/watch?v=Pzkioe7Dvo4)
+- [클라우드 환경에서의 Kafka 운영기](https://www.youtube.com/watch?v=XyuqoWUCdGA)
+- [카프카, 대규모 클러스터 운영 후기](https://www.youtube.com/watch?v=kGYdLiPzTOI)
+- [신뢰성 있는 카프카 애플리케이션을 만드는 3가지 방법](https://www.youtube.com/watch?v=7_VdIFH6M6Q)
+- [Kafka를 활용한 이벤트 기반 아키텍처 구축](https://www.youtube.com/watch?v=DY3sUeGu74M)
+- [Kafka Streams를 활용한 이벤트 스트림 처리 삽질기](https://www.youtube.com/watch?v=YACC1t_oSlA)
+- [네이버 스케일로 카프카 컨슈머 사용하기](https://www.youtube.com/watch?v=OxMdru93E6k)
+- [바르게, 빠르게! Reactive를 품은 Spring Kafka](https://www.youtube.com/watch?v=HzQfJNusnO8)
+- [AWS MSK Connect 효과적으로 운영하기](https://oliveyoung.tech/blog/2023-10-04/oliveyoung-b2b-msk-connect-introduction/)
+- [Amazon MSK에서 올바른 클러스터 유형을 선택하는 방법](https://aws.amazon.com/ko/blogs/tech/how-to-choose-the-right-amazon-msk-cluster-type-for-you/)
+- [데이터 싱크를 위한 MSK Connect 도입](https://techblog.pet-friends.co.kr/데이터-싱크를-위한-msk-connect-도입-feat-cdc-뽀개기-b1f341b495f)
+- [B2B 알림 서비스에 Kafka CDC 적용하기](https://techblog.woowahan.com/10000/)
+- [Apache Kafka를 사용하여 EDA 적용하기](https://techblog.gccompany.co.kr/apache-kafka를-사용하여-eda-적용하기-bf263c79efd0)
+- [실무 관점에서의 Apache Kafka 활용](https://medium.com/@greg.shiny82/실무-관점에서의-apache-kafka-활용-023d468f9182)
+- [우리 팀은 카프카를 어떻게 사용하고 있을까](https://techblog.woowahan.com/17386/)
+
