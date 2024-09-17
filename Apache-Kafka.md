@@ -59,6 +59,7 @@ https://github.com/confluentinc/cp-all-in-one/blob/7.5.0-post/cp-all-in-one/dock
 - [Schema Registry](https://docs.confluent.io/platform/current/schema-registry/index.html)
 - [REST Proxy](https://docs.confluent.io/platform/current/kafka-rest/index.html)
 - [Kafka Streams](https://docs.confluent.io/platform/current/streams/overview.html#kafka-streams)
+- ksqlDB
 
 ## 활용 및 운영 노하우
 - [Kafka 이중화로 다양한 장애 상황 완벽 대처하기](https://www.youtube.com/watch?v=Pzkioe7Dvo4)
@@ -76,4 +77,4 @@ https://github.com/confluentinc/cp-all-in-one/blob/7.5.0-post/cp-all-in-one/dock
 - [Apache Kafka를 사용하여 EDA 적용하기](https://techblog.gccompany.co.kr/apache-kafka를-사용하여-eda-적용하기-bf263c79efd0)
 - [실무 관점에서의 Apache Kafka 활용](https://medium.com/@greg.shiny82/실무-관점에서의-apache-kafka-활용-023d468f9182)
 - [우리 팀은 카프카를 어떻게 사용하고 있을까](https://techblog.woowahan.com/17386/)
-
+- [ksqlDB를 활용한 증권사의 실시간 데이터 처리하기](https://toss.tech/article/ksqldb-realtime-data)
