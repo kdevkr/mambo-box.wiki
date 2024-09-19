@@ -79,3 +79,12 @@ location = /mirror_api_gw {
 ```
 
 - https://repost.aws/ko/knowledge-center/api-gateway-rest-api-sqs-errors
+
+## 참고 이미지
+![image](https://github.com/user-attachments/assets/49ed4071-f722-4501-b340-02a6ba1910a5)
+![image](https://github.com/user-attachments/assets/92aa8186-e8e8-4415-9d5f-d783e274eece)
+![image](https://github.com/user-attachments/assets/0ae3a694-86bf-44eb-a772-5771fac031e5)
+![image](https://github.com/user-attachments/assets/97846cd1-6a6c-4ec6-93fb-a6a60b8859b5)
+![image](https://github.com/user-attachments/assets/14031d93-802d-4bbd-b550-7cabe28bb5d3)
+![image](https://github.com/user-attachments/assets/2c1b4221-71a6-47ce-a29d-fb195c768a71)
+
