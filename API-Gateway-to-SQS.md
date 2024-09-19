@@ -38,3 +38,21 @@ Action=SendMessage&MessageBody=$input.body
 ```sh
 Action=SendMessage&MessageBody=$util.urlEncode($input.body)
 ```
+10. 메서드 응답에 HTTP 상태 코드 200 추가 후
+
+
+## Nginx 에서 API Gateway 로 트래픽 복제 시 오류
+```sh
+no resolver defined to resolve xxxxxx.execute-api.ap-northeast-2.amazonaws.com
+xxxxxx.execute-api.ap-northeast-2.amazonaws.com could not be resolved (110: Operation timed out) while sending to client
+```
+
+API Gateway의 커스텀 도메인으로 이관하기 이전에 기존에 푸시 결과를 받던 Nginx 에서 API Gateway 엔드포인트로 트래픽을 복제하려는 경우 내부 DNS 가 아닌 클라우드플레어 또는 구글 DNS로 지정하면 해결 가능.
+
+```conf
+location = /mirror_api_gw {
+  internal;
+  resolver 1.1.1.1 8.8.8.8 valid=10s;
+  proxy_pass https://xxxxxx.execute-api.ap-northeast-2.amazonaws.com/dev$request_uri;
+}
+```
