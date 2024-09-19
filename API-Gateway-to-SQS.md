@@ -77,6 +77,11 @@ Action=SendMessage&MessageBody=$util.urlEncode($input.body)
 
 #### UnknownOperationException
 
+```
+Thu Sep 19 09:44:10 UTC 2024 : Received response. Status: 404, Integration latency: 2 ms
+Thu Sep 19 09:44:10 UTC 2024 : Endpoint response body before transformations: <UnknownOperationException/>
+```
+
 - 통합 요청 설정에서 HTTP 헤더의 Content-Type을 application/x-www-form-urlencoded 로 설정하지 않는 경우
 - 매핑 템플릿에 Action=SendMessage 를 포함하지 않는 경우
 
