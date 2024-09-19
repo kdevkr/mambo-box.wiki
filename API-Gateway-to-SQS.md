@@ -1,4 +1,4 @@
-> Integrate Amazon API Gateway with Amazon SQS to handle asynchronous REST APIs
+> [Integrate Amazon API Gateway with Amazon SQS to handle asynchronous REST APIs](https://docs.aws.amazon.com/prescriptive-guidance/latest/patterns/integrate-amazon-api-gateway-with-amazon-sqs-to-handle-asynchronous-rest-apis.html)
 
 ## 외부 시스템의 콜백을 API Gateway 로 받아서 SQS 메시지로 전달하기
 
@@ -74,3 +74,5 @@ location = /mirror_api_gw {
   proxy_pass https://xxxxxx.execute-api.ap-northeast-2.amazonaws.com/dev$request_uri;
 }
 ```
+
+- https://repost.aws/ko/knowledge-center/api-gateway-rest-api-sqs-errors
