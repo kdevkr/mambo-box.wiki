@@ -82,6 +82,10 @@ Action=SendMessage&MessageBody=$util.urlEncode($input.body)
 
 #### AccessDenied
 
+```
+{"Error":{"Code":"AccessDenied","Message":"Access to the resource https://sqs.ap-northeast-2.amazonaws.com/xxxxxxxx/kakao-at-result is denied.","Type":"Sender"},"RequestId":"aba6b507-a4c5-512c-a55f-ea625778d5ff"}
+```
+
 - 실행 역할의 IAM Role 이 SQS 대기열에 대한 권한을 가지고 있지 않은 경우
 - 요청 본문에 특수 문자가 포함되어있는 경우
 
