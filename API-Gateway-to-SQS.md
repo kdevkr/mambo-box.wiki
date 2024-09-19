@@ -56,6 +56,7 @@ Action=SendMessage&MessageBody=$util.urlEncode($input.body)
   }
 }
 ```
+11. 통합 응답 설정에 매핑 템플릿의 내용을 `{}`로 설정하여 SQS 응답 결과 노출 방지
 
 
 ## Nginx 에서 API Gateway 로 트래픽 복제 시 오류
