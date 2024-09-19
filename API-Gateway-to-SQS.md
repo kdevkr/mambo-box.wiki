@@ -1,5 +1,8 @@
 > [Integrate Amazon API Gateway with Amazon SQS to handle asynchronous REST APIs](https://docs.aws.amazon.com/prescriptive-guidance/latest/patterns/integrate-amazon-api-gateway-with-amazon-sqs-to-handle-asynchronous-rest-apis.html)
 
+- Amazon API Gateway는 REST 또는 WebSocket Endpoint를 만들 수 있는 서비스
+- AWS Lambda 또는 Amazon SQS 와 같은 AWS 서비스 와 통합 기능 지원
+
 ## 외부 시스템의 콜백을 API Gateway 로 받아서 SQS 메시지로 전달하기
 
 1. API Gateway 에서 사용할 IAM Role 추가 ([AmazonSQSFullAccess](https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AmazonSQSFullAccess.html)를 포함하여도 무방)
