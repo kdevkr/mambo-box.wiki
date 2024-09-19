@@ -4,7 +4,7 @@
 
 - API Gateway 에서 사용할 IAM Role 추가 ([AmazonSQSFullAccess](https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AmazonSQSFullAccess.html)를 포함하여도 무방)
 - SQS 대기열의 액세스 정책으로 API Gateway IAM Role을 추가
-```yaml
+```json
 {
   "Version": "2012-10-17",
   "Id": "__default_policy_ID",
