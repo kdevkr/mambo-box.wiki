@@ -61,6 +61,23 @@ Action=SendMessage&MessageBody=$util.urlEncode($input.body)
 ```
 11. 통합 응답 설정에 매핑 템플릿의 내용을 `{}`로 설정하여 SQS 응답 결과 노출 방지
 
+### 메서드 요청 설정
+- Content-Type 또는 요청 본문에 대한 스키마 검증이 필요한 경우
+
+### 통합 요청 설정
+
+- AWS 서비스 : Simple Queue Service (SQS)
+- HTTP 메서드 : POST
+- 작업 유형 : 경로 재정의 사용
+- 경로 재정의 : account_id/sqs_queue_name
+- 실행 역할 : SQS 권한을 가지는 IAM Role의 ARN
+- URL 요청 헤더 파라미터 : Content-Type 을 'application/x-www-form-urlencoded' 로 매핑
+- 매핑 템플릿 : application/json 에 대해 `Action=SendMessage&MessageBody=$util.urlEncode($input.body)`로 입력
+
+### 통합 응답 설정
+통합 응답을 설정하지 않는 경우 SQS의 응답 메시지가 메서드 응답 본문으로 자동으로 설정된다.
+
+- 매핑 템플릿 : application/json 에 대해 `{}` 으로 입력
 
 ## Nginx 에서 API Gateway 로 트래픽 복제 시 오류
 ```sh
