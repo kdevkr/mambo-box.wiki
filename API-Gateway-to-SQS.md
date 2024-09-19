@@ -38,7 +38,24 @@ Action=SendMessage&MessageBody=$input.body
 ```sh
 Action=SendMessage&MessageBody=$util.urlEncode($input.body)
 ```
-10. 메서드 응답에 HTTP 상태 코드 200 추가 후
+10. 메서드 응답에 HTTP 상태 코드 200 추가 후 테스트
+
+```
+{
+  "SendMessageResponse": {
+    "ResponseMetadata": {
+      "RequestId": "59bece52-e6be-55c7-8a9b-9137287f78ca"
+    },
+    "SendMessageResult": {
+      "MD5OfMessageAttributes": null,
+      "MD5OfMessageBody": "af381f1f7ecc468d444d70bf3bad4e52",
+      "MD5OfMessageSystemAttributes": null,
+      "MessageId": "ad3388f5-7e81-47a0-bc06-2e250cd25094",
+      "SequenceNumber": null
+    }
+  }
+}
+```
 
 
 ## Nginx 에서 API Gateway 로 트래픽 복제 시 오류
