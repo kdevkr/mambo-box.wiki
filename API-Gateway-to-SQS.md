@@ -1,4 +1,5 @@
 > [Integrate Amazon API Gateway with Amazon SQS to handle asynchronous REST APIs](https://docs.aws.amazon.com/prescriptive-guidance/latest/patterns/integrate-amazon-api-gateway-with-amazon-sqs-to-handle-asynchronous-rest-apis.html)
+> [REST API를 Amazon SQS와 통합하고 일반적인 오류를 해결하려면 어떻게 해야 하나요?](https://repost.aws/ko/knowledge-center/api-gateway-rest-api-sqs-errors)
 
 - Amazon API Gateway는 REST 또는 WebSocket Endpoint를 만들 수 있는 서비스
 - AWS Lambda 또는 Amazon SQS 와 같은 AWS 서비스 와 통합 기능 지원
@@ -74,6 +75,17 @@ Action=SendMessage&MessageBody=$util.urlEncode($input.body)
 - URL 요청 헤더 파라미터 : Content-Type 을 'application/x-www-form-urlencoded' 로 매핑
 - 매핑 템플릿 : application/json 에 대해 `Action=SendMessage&MessageBody=$util.urlEncode($input.body)`로 입력
 
+#### UnknownOperationException
+
+- 통합 요청 설정에서 HTTP 헤더의 Content-Type을 application/x-www-form-urlencoded 로 설정하지 않는 경우
+- 매핑 템플릿에 Action=SendMessage 를 포함하지 않는 경우
+
+#### AccessDenied
+
+- 실행 역할의 IAM Role 이 SQS 대기열에 대한 권한을 가지고 있지 않은 경우
+- 요청 본문에 특수 문자가 포함되어있는 경우
+
+
 ### 통합 응답 설정
 통합 응답을 설정하지 않는 경우 SQS의 응답 메시지가 메서드 응답 본문으로 자동으로 설정된다.
 
@@ -94,8 +106,6 @@ location = /mirror_api_gw {
   proxy_pass https://xxxxxx.execute-api.ap-northeast-2.amazonaws.com/dev$request_uri;
 }
 ```
-
-- https://repost.aws/ko/knowledge-center/api-gateway-rest-api-sqs-errors
 
 ## 참고 이미지
 ![image](https://github.com/user-attachments/assets/49ed4071-f722-4501-b340-02a6ba1910a5)
