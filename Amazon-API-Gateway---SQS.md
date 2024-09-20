@@ -6,6 +6,28 @@ Amazon API Gateway는 개발자가 쉽게 REST API를 만들 수 있게 제공�
 - 경로 재정의: `$account_id/$queue_name`
 - 실행 역할: `arn:aws:iam::$account_id:role/apig-sqs-send-msg-policy`
 
+#### SQS 대기열 액세스 정책
+```json
+{
+  "Version": "2012-10-17",
+  "Id": "__default_policy_ID",
+  "Statement": [
+    {
+      "Sid": "__owner_statement",
+      "Effect": "Allow",
+      "Principal": {
+        "AWS": [
+          "arn:aws:iam::$account_id:role/apig-sqs-send-msg-policy",
+          "arn:aws:iam::$account_id:root"
+        ]
+      },
+      "Action": "SQS:*",
+      "Resource": "arn:aws:sqs:ap-northeast-2:$account_id:kakao-at-result"
+    }
+  ]
+}
+```
+
 ### 통합 요청 설정
 - URL 요청 헤더 파라미터: 
   - 이름: `Content-Type`
