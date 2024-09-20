@@ -47,31 +47,29 @@ API Gateway에서 SQS 서비스의 대기열에 대한 `SQS:SendMessage` 권한�
 ### 리소스 정책으로 IP 범위 제한
 ```json
 {
-    "Version": "2012-10-17",
-    "Statement": [
-        {
-            "Effect": "Deny",
-            "Principal": "*",
-            "Action": "execute-api:Invoke",
-            "Resource": [
-                "execute-api:/*"
-            ],
-             
-        },
-        {
-            "Effect": "Allow",
-            "Principal": "*",
-            "Action": "execute-api:Invoke",
-            "Resource": [
-               "execute-api:/*"
-            ],
-            "Condition" : {
-                "IpAddress": {
-                    "aws:SourceIp": [ "115.71.0.0/16" ]
-                }
-            }
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Effect": "Allow",
+      "Principal": "*",
+      "Action": "execute-api:Invoke",
+      "Resource": "arn:aws:execute-api:*"
+    },
+    {
+      "Effect": "Deny",
+      "Principal": "*",
+      "Action": "execute-api:Invoke",
+      "Resource": "arn:aws:execute-api:*",
+      "Condition": {
+        "NotIpAddress": {
+          "aws:SourceIp": [
+            "125.131.88.0/24",
+            "115.71.0.0/16"
+          ]
         }
-    ]
+      }
+    }
+  ]
 }
 ```
 
