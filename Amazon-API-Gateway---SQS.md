@@ -74,3 +74,7 @@ API Gateway에서 SQS 서비스의 대기열에 대한 `SQS:SendMessage` 권한�
     ]
 }
 ```
+
+### API 배포
+- 배포 스테이지의 URL 호출
+- 사용자 지정 도메인 이름 으로 API 매핑 구성
