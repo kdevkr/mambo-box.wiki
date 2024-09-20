@@ -1,0 +1,52 @@
+Amazon API Gateway는 개발자가 쉽게 REST API를 만들 수 있게 제공하는 서비스로 Amazon SQS 서비스와의 통합을 지원.
+
+## 외부 시스템 콜백 처리를 위한 REST API
+- 지역 API 엔드포인트 (글로벌인 경우 엣지 최적화 API 엔드포인트)
+- Simple Queue Service(SQS) 서비스 통합 시 경로 재정의 사용
+- 경로 재정의: `$account_id/$queue_name`
+- 실행 역할: `arn:aws:iam::$account_id:role/apig-sqs-send-msg-policy`
+
+### 통합 요청 설정
+- URL 요청 헤더 파라미터: 
+  - 이름: `Content-Type`
+  - 다음에서 매핑됨: `'application/x-www-form-urlencoded'`
+- 매핑 템플릿
+  - 콘텐츠 유형: `application/json`
+  - 템플릿 본문: `Action=SendMessage&MessageBody=$util.urlEncode($input.body)`
+
+### 통합 응답 설정
+- 메서드 응답 상태 코드: 200
+- 매핑 템플릿
+  - 콘텐츠 유형: `application/json`
+  - 템플릿 본문: `{}`
+
+### 리소스 정책으로 IP 범위 제한
+```json
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Effect": "Deny",
+            "Principal": "*",
+            "Action": "execute-api:Invoke",
+            "Resource": [
+                "execute-api:/*"
+            ],
+             
+        },
+        {
+            "Effect": "Allow",
+            "Principal": "*",
+            "Action": "execute-api:Invoke",
+            "Resource": [
+               "execute-api:/*"
+            ],
+            "Condition" : {
+                "IpAddress": {
+                    "aws:SourceIp": [ "115.71.0.0/16" ]
+                }
+            }
+        }
+    ]
+}
+```
