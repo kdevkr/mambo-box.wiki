@@ -78,3 +78,8 @@ API Gateway에서 SQS 서비스의 대기열에 대한 `SQS:SendMessage` 권한�
 ### API 배포
 - 배포 스테이지의 URL 호출
 - 사용자 지정 도메인 이름 으로 API 매핑 구성
+
+## SQS 대기열 처리 예제 만들기
+
+- [Amazon SQS examples using SDK for Java 2.x](https://docs.aws.amazon.com/sdk-for-java/latest/developer-guide/java_sqs_code_examples.html)
+- [Managing Amazon SQS Queues in Java](https://www.baeldung.com/aws-queues-java)
