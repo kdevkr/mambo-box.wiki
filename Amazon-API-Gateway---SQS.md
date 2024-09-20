@@ -7,7 +7,7 @@ Amazon API Gateway는 개발자가 쉽게 REST API를 만들 수 있게 제공�
 - 실행 역할: `arn:aws:iam::$account_id:role/apig-sqs-send-msg-policy`
 
 #### SQS 대기열에 대한 액세스 정책
-API Gateway에서 SQS 서비스의 대기열에 대한 SendMessage 권한을 포함하도록 액세스 정책 설정
+API Gateway에서 SQS 서비스의 대기열에 대한 `SQS:SendMessage` 권한을 포함하도록 액세스 정책 설정
 
 ```json
 {
