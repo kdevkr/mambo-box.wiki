@@ -7,3 +7,4 @@
 - ISO 15118(충전 프로토콜 표준)
 - [steve](https://github.com/steve-community/steve), [ocpp](https://github.com/mobilityhouse/ocpp)
 - https://aws.amazon.com/ko/blogs/iot/building-an-ocpp-compliant-electric-vehicle-charge-point-operator-solution-using-aws-iot-core/
+- https://docs.aws.amazon.com/architecture-diagrams/latest/electric-vehicle-charging-ocpp-handler/electric-vehicle-charging-ocpp-handler.html
