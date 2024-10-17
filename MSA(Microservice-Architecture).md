@@ -1,0 +1,6 @@
+- Distributed Configuration : Spring Cloud Config or Consul
+- Service Discovery : Spring Cloud Eureka
+- API Gateway : Spring Cloud Gateway
+- Http Client : Spring Cloud OpenFeign
+- Circuit Breaker : Spring Cloud Circuit Breaker + Resilience4j
+- Distributed Tracing : Spring Cloud Sleuth + Zipkin
