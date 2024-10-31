@@ -1,0 +1,2 @@
+- Use firebase-admin-java:9.2.0+
+- Use sendEachMulticast instead of sendMulticast
