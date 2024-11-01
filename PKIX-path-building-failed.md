@@ -7,6 +7,7 @@ Unable to execute HTTP request: PKIX path building failed: sun.security.provider
 ```
 
 - Host: iot.ap-northeast-2.amazonaws.com
+- SDK : [aws-java-sdk-iot](https://github.com/aws/aws-sdk-java/tree/master/aws-java-sdk-iot)
 
 #### 임시 방편
 
