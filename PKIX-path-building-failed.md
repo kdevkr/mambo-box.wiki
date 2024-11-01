@@ -16,6 +16,7 @@ static {
     System.setProperty(SDKGlobalConfiguration.DISABLE_CERT_CHECKING_SYSTEM_PROPERTY, "true");
 }
 ```
+> -Dcom.amazonaws.sdk.disableCertChecking=true
 
 #### 테스트 방법
 
