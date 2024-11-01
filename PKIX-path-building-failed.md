@@ -27,6 +27,8 @@ java -jar java-keystore-test-0.1.0.jar https://self-signed.badssl.com/
 - https://github.com/UniconLabs/java-keystore-ssl-test
 - https://github.com/chromium/badssl.com
 
+> [Amazon Trust Services](https://www.amazontrust.com/repository/) 에서 제공하는 테스트 주소로는 확인 불가
+
 #### 서버 인증서 체인을 확인하는 방법
 
 ```sh
