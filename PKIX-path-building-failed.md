@@ -6,6 +6,8 @@
 Unable to execute HTTP request: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target
 ```
 
+- Host: iot.ap-northeast-2.amazonaws.com
+
 #### 임시 방편
 
 ```java
@@ -23,3 +25,8 @@ java -jar java-keystore-test-0.1.0.jar https://self-signed.badssl.com/
 - https://github.com/UniconLabs/java-keystore-ssl-test
 - https://github.com/chromium/badssl.com
 
+#### 서버 인증서 체인을 확인하는 방법
+
+```sh
+openssl s_client -showcerts -connect iot.ap-northeast-2.amazonaws.com:443 >/dev/null
+```
