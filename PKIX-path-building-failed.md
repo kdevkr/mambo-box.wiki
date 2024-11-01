@@ -1,0 +1,25 @@
+#### 증상
+
+보안 목적의 AWS WAF가 적용된 인프라 환경에서 AWS IoT Core Endpoint에 대한 SDK에서 아래와 같은 오류가 발생한다. 왜?...
+
+```java
+Unable to execute HTTP request: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target
+```
+
+#### 임시 방편
+
+```java
+static {
+    System.setProperty(SDKGlobalConfiguration.DISABLE_CERT_CHECKING_SYSTEM_PROPERTY, "true");
+}
+```
+
+#### 테스트 방법
+
+```sh
+java -jar java-keystore-test-0.1.0.jar https://self-signed.badssl.com/
+```
+
+- https://github.com/UniconLabs/java-keystore-ssl-test
+- https://github.com/chromium/badssl.com
+
