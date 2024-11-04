@@ -7,3 +7,6 @@ TypeError: Failed to fetch dynamically imported module
 - https://ko.vite.dev/guide/build#load-error-handling
 - https://github.com/vitejs/vite/issues/11804#issuecomment-1406182566
 
+#### Backend Integration
+
+Vite 프로젝트를 빌드한 결과를 백엔드 서버 애플리케이션에 포함하여 배포 시 새로운 릴리즈에 대해 백엔드 서버 애플리케이션이 다시 배포될 때 사용자는 이전에 응답받은 index.html 파일에 포함된 빌드 에셋을 참조하여 동적으로 모듈을 요청한다. 백엔드 서버 애플리케이션에는 새로운 릴리즈에 대한 빌드 에셋만을 포함하고 있으므로 사용자는 이전 버전에 대한 Vite 프론트 모듈을 로드할 수 없다.
