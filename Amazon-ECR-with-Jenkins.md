@@ -4,5 +4,7 @@ docker.withRegistry('https://xxxxx.dkr.ecr.ap-northeast2.amazonaws.com', 'ecr:ap
 ERROR: could not find credentials matching ecr:ap-northeast2:aws_credential_id
 ```
 
-- AWS Credential 플러그인이 설치되어있는 상태
-- EC2InstanceProfileForImageBuilderECRContainerBuilds 정책을 가진 젠킨스용 IAM 사용자의 크레덴셜을 추가한 상태
+- AWS Credential 플러그인 설치 완료
+- EC2InstanceProfileForImageBuilderECRContainerBuilds 정책을 가진 젠킨스용 IAM 사용자의 크레덴셜 추가
+
+> 해결 방법 : Amazon ECR 플러그인 설치 필요
