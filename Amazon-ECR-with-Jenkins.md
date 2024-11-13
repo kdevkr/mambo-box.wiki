@@ -8,3 +8,11 @@ ERROR: could not find credentials matching ecr:ap-northeast2:aws_credential_id
 - EC2InstanceProfileForImageBuilderECRContainerBuilds 정책을 가진 젠킨스용 IAM 사용자의 크레덴셜 추가
 
 > 해결 방법 : Amazon ECR 플러그인 설치 필요
+
+
+```sh
++ aws configure list
+/home/jenkins/agent/workspace/sample@tmp/durable-df8ad6d6/script.sh.copy: 4: aws: not found
+```
+
+> 컨테이너 기반으로 동작하는 inbound-agent 노드에 awscli 가 설치되어 있지 않음
