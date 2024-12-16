@@ -29,3 +29,16 @@ cd /opt/keycloak/bin
 ./kcadm.sh config credentials --server http://localhost:8080 --realm master --user admin
 ./kcadm.sh update realms/master -s sslRequired=NONE
 ```
+
+#### Configuring Keycloak
+
+- KC_로 시작되는 환경 변수로 커스터마이징
+- 보안적인 사유로 인하여 KC_HOSTNAME를 통해 [호스트네임](https://www.keycloak.org/server/hostname) 설정을 요구함
+- JAVA_OPTS_KC_HEAP 환경 변수로 JVM 옵션 변경
+- [TLS 인증서를 한시간마다 다시 로드](https://www.keycloak.org/server/enabletls#_certificate_and_key_reloading)하여 갱신(KC_HTTPS_CERTIFICATES_REALOD_PERIOD: 1h)
+
+#### 인증 과정
+
+- https://[호스트네임]:8080/realms/[렐름]
+- https://[호스트네임]:8080/realms/[렐름]/.well-known/openid-configuration
+- https://[호스트네임]:8080/realms/[렐름]/protocol/openid-connect/auth?response_type=code&client_id=[클라이언트 아이디]&redirect_url=[리다이렉트 URL]
