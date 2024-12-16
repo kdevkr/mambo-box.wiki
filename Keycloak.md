@@ -42,3 +42,8 @@ cd /opt/keycloak/bin
 - https://[호스트네임]:8080/realms/[렐름]
 - https://[호스트네임]:8080/realms/[렐름]/.well-known/openid-configuration
 - https://[호스트네임]:8080/realms/[렐름]/protocol/openid-connect/auth?response_type=code&client_id=[클라이언트 아이디]&redirect_url=[리다이렉트 URL]
+
+#### with Spring Boot
+
+- [Keycloak Spring Adapter for Spring Boot 2](https://mvnrepository.com/artifact/org.keycloak/keycloak-spring-boot-starter/25.0.3)
+- [Spring Security OAuth2 for Spring Boot 3](https://developers.redhat.com/articles/2023/07/24/how-integrate-spring-boot-3-spring-security-and-keycloak#spring_boot_3)
