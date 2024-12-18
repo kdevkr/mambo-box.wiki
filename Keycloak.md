@@ -64,5 +64,6 @@ https://localhost:8080/realms/master/protocol/openid-connect/auth?client_id=secu
 
 User Federation으로 외부 DB 사용자 정보를 연계하는 경우 액세스 토큰(JWT)의 클레임에 사용자 식별 아이디와 같은 부가 속성을 넣고자 한다면 [Custom User Attributes](https://www.baeldung.com/keycloak-custom-user-attributes)를 추가하고 클라이언트 스코프(scope)에 따라 지정된 매퍼가 사용되도록 지정해야한다.
 
+- Configure > Realm Settings > General > Unmanaged Attributes > Enabled
 - 새로운 클라이언트 스코프를 추가하지 않고 기존 profile 스코프에 커스텀 속성을 추가
 - [Custom Protocol Mapper](https://www.baeldung.com/keycloak-custom-protocol-mapper)를 직접 구현하여 커스텀 속성에 대한 클레임을 추가
