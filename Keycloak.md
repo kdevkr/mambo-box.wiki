@@ -47,3 +47,16 @@ cd /opt/keycloak/bin
 
 - [Keycloak Spring Adapter for Spring Boot 2](https://mvnrepository.com/artifact/org.keycloak/keycloak-spring-boot-starter/25.0.3)
 - [Spring Security OAuth2 for Spring Boot 3](https://developers.redhat.com/articles/2023/07/24/how-integrate-spring-boot-3-spring-security-and-keycloak#spring_boot_3)
+
+#### [OIDC Layers](https://www.keycloak.org/securing-apps/oidc-layers)
+
+```
+https://localhost:8080/realms/master/protocol/openid-connect/auth?client_id=security-admin-console&redirect_uri=https%3A%2F%2Flocalhost:8080%2Fadmin%2Fmaster%2Fconsole%2F&state=5783f62d-04cf-4656-89f4-6b79a923df5a&response_mode=query&response_type=code&scope=openid&nonce=2643c1da-9ddb-407b-bf42-5dba5d2493ae&code_challenge=sjmgekm3VmhQiRJKp9gwIxPy_CHnU12ABHv-Vlliao4&code_challenge_method=S256
+```
+
+- Configuration: https://localhost:8080/realms/[렐름]/.well-known/openid-configuration
+- Authorization: https://localhost:8080/realms/[렐름]/protocol/openid-connect/auth
+- Obtain Token: https://localhost:8080/realms/[렐름]/protocol/openid-connect/token
+- Userinfo: https://localhost:8080/realms/[렐름]/protocol/openid-connect/userinfo
+- Logout: https://localhost:8080/realms/[렐름]/protocol/openid-connect/logout
+
