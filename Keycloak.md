@@ -47,6 +47,7 @@ cd /opt/keycloak/bin
 
 - [Keycloak Spring Adapter for Spring Boot 2](https://mvnrepository.com/artifact/org.keycloak/keycloak-spring-boot-starter/25.0.3)
 - [Spring Security OAuth2 for Spring Boot 3](https://developers.redhat.com/articles/2023/07/24/how-integrate-spring-boot-3-spring-security-and-keycloak#spring_boot_3)
+- [Keycloak JavaScript Adapter for front-channel](https://www.keycloak.org/securing-apps/javascript-adapter)
 
 #### [OIDC Layers](https://www.keycloak.org/securing-apps/oidc-layers)
 
