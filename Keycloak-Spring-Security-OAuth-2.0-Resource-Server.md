@@ -70,3 +70,13 @@ private static class KeycloakJwtRoleConverter implements Converter<Jwt, Collecti
 
 - 기본적으로 BearerTokenAuthenticationEntryPoint를 통해 오류에 대한 내용이 WWW-Authenticate 응답 헤더에 포함된다
 - PermitAll 인 경로에 대해서도 Authorization 헤더에 Bearer Token이 포함되는 경우 토큰 검증을 수행하면서 401 Unauthorized가 발생할 수 있다
+
+#### JwtDecoder 와 JwkSetUri
+
+- issuer-uri 와 jwk-set-uri를 명시적으로 지정하는 이유는 인증 서버에서 발급하는 토큰에 iss 정보가 포함되지 않거나 iss를 통해 jwks_uri 정보를 가져오지 못하는 경우에 대한 조치이므로 리소스 서버가 Keycloak 인 경우는 생략해도 된다
+
+#### References
+
+- https://erkanyasun.medium.com/securing-your-spring-boot-3-x-application-with-oauth2-and-spring-security-4cf948ba2d4e
+- https://medium.com/@dilankacm/spring-security-architecture-explained-with-jwt-authentication-example-spring-boot-5cc583a9aeac
+- https://blog.octalabs.com/enhancing-security-in-spring-boot-managing-multiple-jwt-issuers-b8d74e2c71c4
