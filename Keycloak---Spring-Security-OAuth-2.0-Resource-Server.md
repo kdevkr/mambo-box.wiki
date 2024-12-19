@@ -1,3 +1,6 @@
+- 사용자 인증 및 토큰 발급을 Frontend Channel에서 수행한다면 서비스 애플리케이션에서는 리소스 서버에 대한 토큰 검증 설정만 수행해도 된다
+- JWT 토큰에 대한 검증을 위해서 리소스를 가지고 있는 Keycloak 서버의 JWKs를 통해 퍼블릭 키를 가져온 후 검증한다
+
 ```groovy
 dependencies {
     implementation 'org.springframework.boot:spring-boot-starter-oauth2-resource-server'
