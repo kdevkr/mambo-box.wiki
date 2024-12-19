@@ -58,3 +58,13 @@ private static class KeycloakJwtRoleConverter implements Converter<Jwt, Collecti
     }
 }
 ```
+
+#### JwtAuthenticationConverter
+
+- JwtAuthenticationConverter 에서 사용될 KeycloakJwtRoleConverter 를 작성함으로써 JWT 토큰에 대한 애플리케이션 권한을 설정
+- Keycloak 에서는 roles, realm_access, resource_access 가 claims 에 포함되어있으므로 필요시 GrantedAuthority 로 추가하면 된다
+
+#### 오류 및 예외 상황 케이스
+
+- 기본적으로 BearerTokenAuthenticationEntryPoint를 통해 오류에 대한 내용이 WWW-Authenticate 응답 헤더에 포함된다
+- PermitAll 인 경로에 대해서도 Authorization 헤더에 Bearer Token이 포함되는 경우 토큰 검증을 수행하면서 401 Unauthorized가 발생할 수 있다
