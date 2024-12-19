@@ -26,4 +26,32 @@ public SecurityFilterChain securityFilterChain(HttpSecurity http) throws Excepti
                     .jwtAuthenticationConverter(jwtAuthenticationConverter())));
     return http.build();
 }
+
+@Bean
+public JwtDecoder jwtDecoder() {
+    return NimbusJwtDecoder
+            .withJwkSetUri(keycloakProperties.getJwkSetUri())
+            .build();
+}
+
+private JwtAuthenticationConverter jwtAuthenticationConverter() {
+    JwtAuthenticationConverter jwtConverter = new JwtAuthenticationConverter();
+    jwtConverter.setJwtGrantedAuthoritiesConverter(new KeycloakJwtRoleConverter());
+    return jwtConverter;
+}
+
+private static class KeycloakJwtRoleConverter implements Converter<Jwt, Collection<GrantedAuthority>> {
+    private static final String ROLE_PREFIX = "ROLE_";
+
+    @Override
+    public Collection<GrantedAuthority> convert(Jwt jwt) {
+        Set<String> roles = new HashSet<>();
+
+        // TODO: extract granted role from JWT Claims.
+
+        return roles.stream()
+                .map(role -> new SimpleGrantedAuthority(ROLE_PREFIX + role))
+                .collect(Collectors.toList());
+    }
+}
 ```
