@@ -74,4 +74,4 @@ User Federation으로 외부 DB 사용자 정보를 연계하는 경우 액세�
 
 - OAuth 2.0 프로토콜에서 확장된 인증 매커니즘
 - ID Token + Access Token
-
+- https://hudi.blog/open-id/
