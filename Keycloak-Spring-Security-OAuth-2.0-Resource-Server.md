@@ -80,3 +80,4 @@ private static class KeycloakJwtRoleConverter implements Converter<Jwt, Collecti
 - https://erkanyasun.medium.com/securing-your-spring-boot-3-x-application-with-oauth2-and-spring-security-4cf948ba2d4e
 - https://medium.com/@dilankacm/spring-security-architecture-explained-with-jwt-authentication-example-spring-boot-5cc583a9aeac
 - https://blog.octalabs.com/enhancing-security-in-spring-boot-managing-multiple-jwt-issuers-b8d74e2c71c4
+- https://github.com/ivangfr/spring-boot-nginx-keycloak-cluster/blob/main/simple-service/src/main/java/com/ivanfranchin/simpleservice/security/JwtAuthenticationTokenConverter.java
