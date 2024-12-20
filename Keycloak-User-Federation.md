@@ -18,6 +18,8 @@
 
 키클록의 Event Listener SPI를 통해 키클록에 의해 발생하는 사용자 등록, 로그인, 비밀번호 변경 등에 대한 이벤트를 받아서 원하는 동작을 수행할 수 있도록 구현할 수 있음
 
+> 단, 비밀번호 변경 이벤트에서는 사용자가 입력한 비밀번호 평문을 포함하고 있지 않으므로 사용자 페더레이션 DB에 대한 비밀번호 업데이트는 CredentialInputUpdater SPI의 updateCredential 함수를 통해 수행해야한다
+
 #### References
 - [Keycloak - Configuring providers](https://www.keycloak.org/server/configuration-provider)
 - [Using Custom User Providers with Keycloak](https://www.baeldung.com/java-keycloak-custom-user-providers)
