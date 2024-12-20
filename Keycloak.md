@@ -77,3 +77,18 @@ User Federation으로 외부 DB 사용자 정보를 연계하는 경우 액세�
 - https://hudi.blog/open-id/
 - https://localhost:8080/realms/[렐름]/account → https://localhost:8080/realms/[realm]/protocol/openid-connect/auth?client_id=account-console...
 
+#### Front Authorication Code Flow
+
+```js
+await keycloak.init({
+    flow: 'standard',
+    onLoad: 'check-sso',
+    pkceMethod: 'S256'
+})
+```
+
+- Clients > Settings > Capability Config > Client authentication : Off
+- Clients > Settings > Capability Config > Authorization : Off
+- Clients > Settings > Capability Config > Authentication flow > Standard Flow : On
+- Clients > Advanced > OpenID Connect Compatibility Modes > Use refresh tokens : On
+- Clients > Advanced > Advanced Settings > Proof Key for Code Exchange Code Challenge Method : S256
