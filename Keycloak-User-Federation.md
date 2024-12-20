@@ -6,6 +6,7 @@
 - /opt/keycloak/providers/keycloak-custom.jar
 
 #### RemoteUserStorageProvider
+- AbstractUserAdapterFederatedStorage
 - UserStorageProviderFactory
 - UserStorageProvider
 - UserLookupProvider
