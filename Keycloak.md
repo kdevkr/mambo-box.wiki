@@ -77,7 +77,9 @@ User Federation으로 외부 DB 사용자 정보를 연계하는 경우 액세�
 - https://hudi.blog/open-id/
 - https://localhost:8080/realms/[렐름]/account → https://localhost:8080/realms/[realm]/protocol/openid-connect/auth?client_id=account-console...
 
-#### Front Authorication Code Flow
+#### Front Authorization Code Flow
+
+프론트 채널에서 리프레시 토큰을 포함하여 인증 토큰을 발급하는 경우 Authorization Code Flow 를 수행하여야하며 백엔드와 다르게 Redirect URL에 토큰 정보가 포함되므로 PKCE(code_challenge + code-challenge-method) 파라미터를 포함하는게 좋다.
 
 ```js
 await keycloak.init({
