@@ -6,6 +6,8 @@
 - /opt/keycloak/providers/keycloak-custom.jar
 
 #### RemoteUserStorageProvider
+[User Storage SPI - Provider capability interfaces](https://www.keycloak.org/docs/latest/server_development/#_provider_capability_interfaces)
+
 - AbstractUserAdapterFederatedStorage
 - UserStorageProviderFactory
 - UserStorageProvider
