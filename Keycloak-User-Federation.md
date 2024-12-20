@@ -14,6 +14,7 @@
 - UserRegistrationProvider
 - CredentialInputValidator
 - CredentialInputUpdater
+- StorageId.keycloakId
 
 #### CustomEventListenerProvider
 
