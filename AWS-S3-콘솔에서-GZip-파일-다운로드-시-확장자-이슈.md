@@ -3,3 +3,5 @@ AWS S3 버킷에 업로드된 .gz 파일을 S3 콘솔에서 다운로드 시도�
 AWS S3 CLI로 업로드된 파일이며 객체의 메타데이터에 Content-Type이 text/csv로 등록되어있다. AWS 측에서 자동으로 데이터 형식을 추론하여 설정해주는게 잘못된 것 같다.
 
 AWS S3 CLI에서 content-type 옵션으로 수동으로 지정할 수 있으며 S3 콘솔에서는 이미 등록된 파일 객체에 대해 메타데이터 편집이 불가능하므로 복사 기능을 활용하여 대체되도록 해야한다.
+
+시스템 정의 - Content-Type 선택 - application/x-gzip 입력
