@@ -22,6 +22,9 @@ spring.cache:
   type: caffeine
   caffeine.spec: maximumSize=1000,expireAfterAccess=PT5M
   cache-names: category, book
+
+# for trace caching
+logging.level.org.springframework.cache: trace 
 ```
 
 - CaffeineSpec : https://github.com/ben-manes/caffeine/wiki/Specification
