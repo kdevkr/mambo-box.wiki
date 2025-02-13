@@ -30,6 +30,6 @@ spring.cache:
 - https://docs.spring.io/spring-boot/reference/io/caching.html#io.caching.provider.caffeine
 - https://www.baeldung.com/java-caching-caffeine
 - https://www.baeldung.com/spring-boot-caffeine-cache
-- https://medium.com/naverfinancial/%EB%8B%88%EB%93%A4%EC%9D%B4-caffeine-%EB%A7%9B%EC%9D%84-%EC%95%8C%EC%95%84-f02f868a6192
+- [니들이 caffeine 맛을 알아?](https://medium.com/naverfinancial/%EB%8B%88%EB%93%A4%EC%9D%B4-caffeine-%EB%A7%9B%EC%9D%84-%EC%95%8C%EC%95%84-f02f868a6192)
 
 
