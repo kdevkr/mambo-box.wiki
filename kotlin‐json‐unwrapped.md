@@ -1,2 +1,2 @@
-ObjectMapper의 @JsonUnwrapped 로 풀어진 형태(flatten)의 문자열로 직렬화할 수 있다. 그러나, 자바 기반이 아닌 코틀린 기반 스프링 애플리케이션에서는 동작하지 않는다?
+ObjectMapper의 [@JsonUnwrapped](https://fasterxml.github.io/jackson-annotations/javadoc/2.8/com/fasterxml/jackson/annotation/JsonUnwrapped.html) 로 풀어진 형태(flatten)의 문자열로 직렬화가 가능하다. 그러나, @JsonUnwrapped 는 Getter와 Setter가 포함되지 않는 [Map 이라면 지원하지 않는](https://stackoverflow.com/a/18043785)다.
 
