@@ -1,1 +1,0 @@
-Public IP로 연결된 Bastion Host 또는 SSM(Session Manager) 가 아니더라도 프라이빗 서브넷에 위치한 인스턴스에 연결하기 위해서 EC2 Instance Connect Endpoint를 사용하여 퍼블릭 IP 할당없이 연결할 수 있다. 접속과 관련된 로그는 CloudTrail에 남으며 AZ(가용영역)간 데이터 전송 비용만 발생한다.
