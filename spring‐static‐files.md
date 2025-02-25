@@ -6,3 +6,5 @@ site.manifest 파일이 올바르지 않게 응답된 이유
 ```yml
 spring.mvc.static-path-pattern: /**
 ```
+
+Vite 기반 Vue.js 로 만들어진 에셋 파일이 빌드되어 static 폴더에 포함해서 배포하고 있다. 스프링 컨트롤러에서 모든 경로에 대한 매핑을 수행하는 경우 어떤 동작을 하게 될까?
