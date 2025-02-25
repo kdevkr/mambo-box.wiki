@@ -8,3 +8,5 @@ spring.mvc.static-path-pattern: /**
 ```
 
 Vite 기반 Vue.js 로 만들어진 에셋 파일이 빌드되어 static 폴더에 포함해서 배포하고 있다. 스프링 컨트롤러에서 모든 경로에 대한 매핑을 수행하는 경우 어떤 동작을 하게 될까?
+
+[Static Resources](https://docs.spring.io/spring-framework/reference/web/webmvc/mvc-config/static-resources.html)는 경로 기반 리소스를 정적 파일로 알아서 응답해주는 Spring MVC의 옵션이다.
