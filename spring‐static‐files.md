@@ -13,7 +13,7 @@ Vite 기반 Vue.js 로 만들어진 에셋 파일이 빌드되어 static 폴더�
 
 **Server Compression**
 
-톰캣 기반 [GZip 압축 레벨은 활성화 여부](https://tomcat.apache.org/tomcat-10.1-doc/api/org/apache/coyote/CompressionConfig.html)로 Nginx 에서처럼 Gzip 압축 레벨을 0-9 사이로 설정할 수 없음
+톰캣 기반 [GZip 압축 레벨은 활성화 여부](https://tomcat.apache.org/tomcat-10.1-doc/api/org/apache/coyote/CompressionConfig.html)로 Nginx 에서처럼 Gzip 압축 레벨을 1-9 사이로 설정할 수 없음
 
 ```yaml
 spring.web.resources.chain:
