@@ -11,7 +11,9 @@ Vite 기반 Vue.js 로 만들어진 에셋 파일이 빌드되어 static 폴더�
 
 [Static Resources](https://docs.spring.io/spring-framework/reference/web/webmvc/mvc-config/static-resources.html)는 경로 기반 리소스를 정적 파일로 알아서 응답해주는 Spring MVC의 옵션이다.
 
-**Server Compression** - Gzip Level 4
+**Server Compression**
+
+톰캣 기반 [GZip 압축 레벨은 활성화 여부](https://tomcat.apache.org/tomcat-10.1-doc/api/org/apache/coyote/CompressionConfig.html)로 Nginx 에서처럼 Gzip 압축 레벨을 0-9 사이로 설정할 수 없음
 
 ```yaml
 spring.web.resources.chain:
@@ -25,4 +27,5 @@ server:
 ```
 
 - [spring-boot/issues/21369](https://github.com/spring-projects/spring-boot/issues/21369)
+- [spring-boot/issues/25748](https://github.com/spring-projects/spring-boot/issues/25748)
 - [Apache Tomcat 10 Configuration Reference](https://tomcat.apache.org/tomcat-10.1-doc/config/http.html)
