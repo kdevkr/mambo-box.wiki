@@ -23,3 +23,6 @@ server:
     enabled: true
     min-response-size: 2KB
 ```
+
+- [spring-boot/issues/21369](https://github.com/spring-projects/spring-boot/issues/21369)
+- [Apache Tomcat 10 Configuration Reference](https://tomcat.apache.org/tomcat-10.1-doc/config/http.html)
