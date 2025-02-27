@@ -1,0 +1,10 @@
+사물 생성
+퍼블릭 키 및 인증서 생성
+사물에 인증서 등록
+연결 테스트
+인증서 연결 해제
+
+https://github.com/aws/aws-iot-device-sdk-java-v2
+
+https://github.com/aws/aws-iot-device-sdk-java-v2/tree/main/samples
+
