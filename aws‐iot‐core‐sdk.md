@@ -4,8 +4,10 @@
 연결 테스트
 인증서 연결 해제
 
+자바 SDK
 https://github.com/aws/aws-iot-device-sdk-java-v2
 
+자바 SDK 샘플 예제
 https://github.com/aws/aws-iot-device-sdk-java-v2/tree/main/samples
 
 AWS IoT Core SDK 필요 권한
