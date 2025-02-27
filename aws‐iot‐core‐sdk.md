@@ -8,3 +8,5 @@ https://github.com/aws/aws-iot-device-sdk-java-v2
 
 https://github.com/aws/aws-iot-device-sdk-java-v2/tree/main/samples
 
+https://docs.aws.amazon.com/service-authorization/latest/reference/list_awsiot.html#awsiot-actions-as-permissions
+
