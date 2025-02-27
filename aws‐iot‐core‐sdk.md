@@ -16,3 +16,6 @@ https://docs.aws.amazon.com/service-authorization/latest/reference/list_awsiot.h
 
 사물 연결을 위한 X.509 클라이언트 인증서 생성
 https://docs.aws.amazon.com/iot/latest/apireference/API_CreateKeysAndCertificate.html#API_CreateKeysAndCertificate_RequestSyntax
+
+AWS IoT 루트 CA 인증서
+https://docs.aws.amazon.com/iot/latest/developerguide/server-authentication.html#server-authentication-certs
