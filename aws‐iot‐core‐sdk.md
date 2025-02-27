@@ -8,6 +8,7 @@ https://github.com/aws/aws-iot-device-sdk-java-v2
 
 https://github.com/aws/aws-iot-device-sdk-java-v2/tree/main/samples
 
+AWS IoT Core SDK 필요 권한
 https://docs.aws.amazon.com/service-authorization/latest/reference/list_awsiot.html#awsiot-actions-as-permissions
 
 
