@@ -10,3 +10,6 @@ https://github.com/aws/aws-iot-device-sdk-java-v2/tree/main/samples
 
 https://docs.aws.amazon.com/service-authorization/latest/reference/list_awsiot.html#awsiot-actions-as-permissions
 
+
+사물 연결을 위한 X.509 클라이언트 인증서 생성
+https://docs.aws.amazon.com/iot/latest/apireference/API_CreateKeysAndCertificate.html#API_CreateKeysAndCertificate_RequestSyntax
