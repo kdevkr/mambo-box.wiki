@@ -16,6 +16,16 @@ AWS IoT 엔드포인트에 인증하기 위해 사용되는 X.509 클라이언�
 - 인증서 교체로 인해 더이상 사용되지 않는 인증서 회수
 
 
+#### 클라이언트 인증
+
+AWS IoT 에서는 클라이언트 인증을 위해 3가지 옵션으로 인증 주체(Principal)를 지원
+
+- X.509 클라이언트 인증서
+- IAM Role
+- Amazon Cognito ID
+
+
+
 자바 SDK
 https://github.com/aws/aws-iot-device-sdk-java-v2
 
