@@ -41,3 +41,7 @@ https://docs.aws.amazon.com/iot/latest/apireference/API_CreateKeysAndCertificate
 
 AWS IoT 루트 CA 인증서
 https://docs.aws.amazon.com/iot/latest/developerguide/server-authentication.html#server-authentication-certs
+
+
+#### Mac 에서의 TLS 동작
+[Mac-Only TLS Behavior](https://github.com/aws/aws-iot-device-sdk-java-v2?tab=readme-ov-file#mac-only-tls-behavior) 정보에 따르면, 맥에서는 키 체인에서 인증서 키 페어를 가져오므로 프로그래밍 방식으로 전달한 키는 무시된다.
