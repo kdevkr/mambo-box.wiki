@@ -57,3 +57,8 @@ https://docs.aws.amazon.com/iot/latest/developerguide/server-authentication.html
 - Publish : 메시지 브로커에 메시지를 보낼 수 있는 권한
 - Receive : 메시지 브로커로부터 메시지를 수신할 수 있는 권한
 
+#### IoT Device 에서 MQTT5 클라이언트를 만들때
+
+> While MQTT5 clients can be created without the use of a MQTT5 client builder, it is strongly recommended to use a MQTT5 client builder when connecting to AWS IoT Core.
+
+AWS IoT Core 디바이스 엔드포인트로 연결할 때에는 MQTT5 클라이언트 빌더로 만드는 것을 권장
