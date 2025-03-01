@@ -62,3 +62,5 @@ https://docs.aws.amazon.com/iot/latest/developerguide/server-authentication.html
 > While MQTT5 clients can be created without the use of a MQTT5 client builder, it is strongly recommended to use a MQTT5 client builder when connecting to AWS IoT Core.
 
 AWS IoT Core 디바이스 엔드포인트로 연결할 때에는 MQTT5 클라이언트 빌더로 만드는 것을 권장
+
+AWS IoT Core 디바이스 엔드포인트는 AWS IoT Core의 데이터 플레인 엔드포인트(Data-ATS)이다.
