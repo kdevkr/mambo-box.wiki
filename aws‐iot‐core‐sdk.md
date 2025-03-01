@@ -49,3 +49,11 @@ https://docs.aws.amazon.com/iot/latest/developerguide/server-authentication.html
 
 #### 비활성화 상태로 인증서를 만드는 경우
 비활성화 상태로 인증서를 만드는 경우 1시간 후 만료되는 certificateOwnershipToken 이 발급되며 해당 시간동안 사용되지 않으면 생성된 인증서는 파기(Delete)된다.
+
+#### IoT 디바이스 MQTT 권한 정책
+[권한 정책](https://docs.aws.amazon.com/ko_kr/iot/latest/developerguide/example-iot-policies.html) 중 `iot:Connect`, `iot:Publish`, `iot:Receive` 권한이 필요하다.
+
+- Connect : IoT Core 메시지 브로커에 연결할 수 있는 권한으로 클라이언트 아이디는 중복될 수 없다.
+- Publish : 메시지 브로커에 메시지를 보낼 수 있는 권한
+- Receive : 메시지 브로커로부터 메시지를 수신할 수 있는 권한
+
