@@ -45,3 +45,7 @@ https://docs.aws.amazon.com/iot/latest/developerguide/server-authentication.html
 
 #### Mac 에서의 TLS 동작
 [Mac-Only TLS Behavior](https://github.com/aws/aws-iot-device-sdk-java-v2?tab=readme-ov-file#mac-only-tls-behavior) 정보에 따르면, 맥에서는 키 체인에서 인증서 키 페어를 가져오므로 프로그래밍 방식으로 전달한 키는 무시된다.
+
+
+#### 비활성화 상태로 인증서를 만드는 경우
+비활성화 상태로 인증서를 만드는 경우 1시간 후 만료되는 certificateOwnershipToken 이 발급되며 해당 시간동안 사용되지 않으면 생성된 인증서는 파기(Delete)된다.
