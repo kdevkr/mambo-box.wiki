@@ -7,7 +7,8 @@ org.postgresql.util.PSQLException: FATAL: PAM authentication failed for user "ia
 
 - 일시적으로 JDBC 커넥션을 연결할 수 없는 증상 (WireGuard 클라이언트 아이피 충돌 문제)
 - 잠자기 모드 이후 사용중인 커넥션에서 IAM 인증이 올바르지 않는 현상 (IamAuthConnectionPlugin 에서 토큰을 갱신하지 못함)
-- HikariCP의 maxLifetime 설정을 기본 30분 보다 작게 설정
+- HikariCP의 max-lifetime을 기본값 30분 보다 작게 설정 (wait_timeout은 MySQL 설정 옵션)
+- HikariCP의 keepalive-time을 IAM 플러그인의 iamExpiration 의 기본값 15분보다 작게 설정
 
 
 
