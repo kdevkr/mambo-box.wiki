@@ -8,6 +8,7 @@ AWS_PROFILE 환경 변수는 [기본 프로파일을 지정하는 옵션](https:
 
 ```
 Error occurred while opening a connection: 'org.postgresql.util.PSQLException: FATAL: PAM authentication failed for user "iam_user"'
+[cluster-endpoint]:5432/?DBUser=iam_user&Action=connect&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEPb*******&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20250307T060442Z&X-Amz-SignedHeaders=host&X-Amz-Expires=900&X-Amz-Credential=******2WAAH%2F20250307%2Fap-northeast-2%2Frds-db%2Faws4_request&X-Amz-Signature=6d0f87518f4e6ed80dc857deb398984f66ba8922bcf150e32471dc4a6fc9679d
 ```
 
 AWS_SESSION_TOKEN 환경 변수에 의한 임시 크레덴셜 방식은 만료된 토큰인 경우 자동으로 재발급하는 과정을 거치지 않으므로 AWS Connection 으로 자바 애플리케이션을 구동하는 경우 실행 시점의 토큰이 유지되어 오랫동안 사용되지 않으면 AWS JDBC Wrapper의 IAM Authentication 플러그인에서 기본 크레덴셜 프로바이더에 의해 만료된 토큰으로 계속 시도된다.
