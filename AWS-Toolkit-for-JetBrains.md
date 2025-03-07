@@ -4,3 +4,4 @@ AWS_PROFILE 환경 변수는 [기본 프로파일을 지정하는 옵션](https:
 - [Credential settings retrieval order](https://docs.aws.amazon.com/sdk-for-java/latest/developer-guide/credentials-chain.html)
 - [Reload profile credentials](https://docs.aws.amazon.com/sdk-for-java/latest/developer-guide/credentials-profiles.html)
 - [2.x Environment Variable](https://docs.aws.amazon.com/sdk-for-java/latest/developer-guide/migration-env-and-system-props.html)
+- [Creating a shared credentials file from the AWS Toolkit for JetBrains](https://docs.aws.amazon.com/toolkit-for-jetbrains/latest/userguide/setup-credentials.html#setup-credentials-first-connect)
