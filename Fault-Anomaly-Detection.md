@@ -25,7 +25,7 @@
 
 **Distance based Anomaly Detection**
   - KNN(K-Nearest-Neighbors)
-  - KOF(Local Outlier Factor)
+  - LOF(Local Outlier Factor)
   - Mahalanobis Distance
   
 
