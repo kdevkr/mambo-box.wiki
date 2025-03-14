@@ -21,7 +21,7 @@
   - K-means
   - DBSCAN
 
-**거리 기반 이상탐지**
+**Distance based Anomaly Detection**
   - Mahalanobis Distance
   - KNN(K-Nearest-Neighbors)
 
