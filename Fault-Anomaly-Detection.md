@@ -7,8 +7,9 @@
 스마트 팩토리, IoT 디바이스에서 발생하는 시계열 데이터는 정상적인 데이터와 비정상적인 데이터를 분류하기 위한 샘플링이 어려운 특징이 있으며 
 
 **통계학적 이상탐지**
+  - Z-score
   - 3-sigma
-  - ARIMA
+  - ARIMA(AutoRegressive Integrated Moving Average)
 
 **머신러닝 기반 이상탐지**
   - Isolation Forest (Regression Decision Tree)
