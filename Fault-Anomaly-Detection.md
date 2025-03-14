@@ -13,6 +13,8 @@
 
 **머신러닝 기반 이상탐지**
   - [Isolation Forest](https://medium.com/@corymaklin/isolation-forest-799fceacdda4) (Regression Decision Tree)
+
+**Kernel based Anomaly Detection**
   - [One-Class SVM(Support Vector Machine)](https://scikit-learn.org/stable/modules/generated/sklearn.svm.OneClassSVM.html)
   - Deep SVDD(Support Vector Data Description)
 
