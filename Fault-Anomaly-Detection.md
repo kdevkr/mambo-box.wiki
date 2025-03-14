@@ -1,7 +1,7 @@
 **폴트 이상감지**
 
 - 폴트(Fault)는 시스템 오류이며, 트립(Trip)은 폴트 방지를 위해 이상 탐지로 보호된 상태
-- 이상 감지(Anomaly detection)는 시계열 데이터가 정상적이지 않은 범위의 값을 가지는 경우를 샘플링하여 분류된 상태
+- [이상 감지(Anomaly detection)](https://aws.amazon.com/what-is/anomaly-detection/)는 시계열 데이터가 정상적이지 않은 범위의 값을 가지는 경우를 샘플링하여 분류된 상태
 - [이상치를 탐지](https://docs.aws.amazon.com/ko_kr/AmazonCloudWatch/latest/monitoring/CloudWatch_Anomaly_Detection.html)하는 방법에는 [통계학적 방법](https://meetup.nhncloud.com/posts/366)에서 머신러닝(기계학습), 딥러닝 기반으로 발전하였음
 
 스마트 팩토리, IoT 디바이스에서 발생하는 시계열 데이터는 정상적인 데이터와 비정상적인 데이터를 분류하기 위한 샘플링이 어려운 특징이 있으며 
