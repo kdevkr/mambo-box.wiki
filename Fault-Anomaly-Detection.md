@@ -24,8 +24,10 @@
   - DBSCAN
 
 **Distance based Anomaly Detection**
-  - Mahalanobis Distance
   - KNN(K-Nearest-Neighbors)
+  - KOF(Local Outlier Factor)
+  - Mahalanobis Distance
+  
 
 **Reconstruction error based Anomaly Detection**
 
