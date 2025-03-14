@@ -17,13 +17,16 @@
   - GAN(Generative Adversarial Network)
   - LSTM
 
-**클러스터링 기반 이상탐지**
+**Clustering based Anomaly Detection**
   - K-means
   - DBSCAN
 
 **Distance based Anomaly Detection**
   - Mahalanobis Distance
   - KNN(K-Nearest-Neighbors)
+
+**Principal Component Analysis based Anomaly Detection**
+비정상적인 이상치인 경우 재구성(Reconstruction) 시 오차가 크다고 가정하여 이상치를 식별
 
 #### Refs
 - https://redis.io/learn/howtos/frauddetection
