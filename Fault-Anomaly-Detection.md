@@ -14,7 +14,6 @@
 **머신러닝 기반 이상탐지**
   - Isolation Forest (Regression Decision Tree)
   - One-Class SVM(Support Vector Machine)
-  - LSTM
 
 **Clustering based Anomaly Detection**
   - K-means
@@ -29,7 +28,7 @@
 복원(재구성) 시 발생하는 오차가 큰 경우 이상치 데이터로 판별
 
 - GAN(Generative Adversarial Network)
-- AE(AutoEncoder)
+- LSTM AE(AutoEncoder)
 - Principal Component Analysis
 
 #### Refs
