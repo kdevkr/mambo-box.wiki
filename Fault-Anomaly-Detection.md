@@ -35,7 +35,7 @@
 
 - GAN(Generative Adversarial Network)
 - LSTM AE(AutoEncoder)
-- Principal Component Analysis
+- PCA(Principal Component Analysis)
 
 #### Refs
 - https://redis.io/learn/howtos/frauddetection
