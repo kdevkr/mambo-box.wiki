@@ -8,7 +8,7 @@
 
 **통계학적 이상탐지**
   - [Z-score](https://loyalty.dev/posts/anomaly-detection-with-z-score)
-  - 3-sigma
+  - [3-sigma Rule](https://codefinity.com/courses/v2/165dbadd-b48e-4a7f-8b0d-1b8477c22a1d/047e166d-bc62-4bd1-8114-f0771ef62d83/a087d692-2177-4251-ac77-9466243454e4)
   - ARIMA(AutoRegressive Integrated Moving Average) : 예측 오차를 활용한 통계적 이상 탐지 방법
 
 **머신러닝 기반 이상탐지**
