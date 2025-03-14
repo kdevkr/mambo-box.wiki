@@ -13,7 +13,7 @@
 
 **머신러닝 기반 이상탐지**
   - Isolation Forest (Regression Decision Tree)
-  - One-Class SVM(Support Vector Machine)
+  - [One-Class SVM(Support Vector Machine)](https://scikit-learn.org/stable/modules/generated/sklearn.svm.OneClassSVM.html)
 
 **Clustering based Anomaly Detection**
   - K-means
@@ -36,3 +36,4 @@
 - https://hakibenita.com/sql-anomaly-detection
 - https://github.com/openvinotoolkit/anomalib
 - https://github.com/yzhao062/anomaly-detection-resources
+- https://meetup.nhncloud.com/posts/362
