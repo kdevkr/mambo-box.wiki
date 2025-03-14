@@ -25,7 +25,7 @@
 
 **Distance based Anomaly Detection**
   - KNN(K-Nearest-Neighbors)
-  - LOF(Local Outlier Factor) : k 거리와의 밀도(density)를 계산하여 이상치를 판별
+  - [LOF(Local Outlier Factor)](https://medium.com/@ilyurek/anomaly-detection-with-local-outlier-factor-lof-b1b82227c15e) : k 거리와의 밀도(density)를 계산하여 이상치를 판별
   - Mahalanobis Distance
   
 
