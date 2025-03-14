@@ -15,7 +15,6 @@
   - Isolation Forest (Regression Decision Tree)
   - One-Class SVM(Support Vector Machine)
   - Autoencoder
-  - GAN(Generative Adversarial Network)
   - LSTM
 
 **Clustering based Anomaly Detection**
@@ -26,9 +25,9 @@
   - Mahalanobis Distance
   - KNN(K-Nearest-Neighbors)
 
-**Principal Component Analysis based Anomaly Detection**
-
-비정상적인 이상치인 경우 재구성(Reconstruction) 시 오차가 크다고 가정하여 이상치를 식별
+**Reconstruction error based Anomaly Detection**
+- GAN(Generative Adversarial Network)
+- Principal Component Analysis
 
 #### Refs
 - https://redis.io/learn/howtos/frauddetection
