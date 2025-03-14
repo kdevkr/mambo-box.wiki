@@ -13,7 +13,6 @@
 **머신러닝 기반 이상탐지**
   - Isolation Forest (Regression Decision Tree)
   - One-Class SVM(Support Vector Machine)
-  - KNN(K-Nearest-Neighbors)
   - Autoencoder
   - GAN(Generative Adversarial Network)
   - LSTM
@@ -24,6 +23,7 @@
 
 **거리 기반 이상탐지**
   - Mahalanobis Distance
+  - KNN(K-Nearest-Neighbors)
 
 #### Refs
 - https://redis.io/learn/howtos/frauddetection
