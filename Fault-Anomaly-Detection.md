@@ -28,3 +28,5 @@
 #### Refs
 - https://redis.io/learn/howtos/frauddetection
 - https://hakibenita.com/sql-anomaly-detection
+- https://github.com/openvinotoolkit/anomalib
+- https://github.com/yzhao062/anomaly-detection-resources
