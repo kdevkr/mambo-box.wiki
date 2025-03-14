@@ -11,8 +11,8 @@
   - [Z-score](https://loyalty.dev/posts/anomaly-detection-with-z-score) : 3시그마 규칙에 의해 Z스코어가 3보다 크면 이상치로 판단
   - [ARIMA(AutoRegressive Integrated Moving Average)](https://medium.com/aimonks/anomaly-detection-for-time-series-analysis-eeecd6282f53) : 시계열 예측 오차를 활용한 통계적 이상 탐지 방법
 
-**머신러닝 기반 이상탐지**
-  - [Isolation Forest](https://medium.com/@corymaklin/isolation-forest-799fceacdda4) (Regression Decision Tree)
+**Decision Tree based Anomaly Detection**
+  - [Isolation Forest](https://medium.com/@corymaklin/isolation-forest-799fceacdda4)
 
 **Kernel based Anomaly Detection**
   - [One-Class SVM(Support Vector Machine)](https://scikit-learn.org/stable/modules/generated/sklearn.svm.OneClassSVM.html)
