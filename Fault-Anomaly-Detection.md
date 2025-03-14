@@ -9,7 +9,7 @@
 **통계학적 이상탐지**
   - Z-score
   - 3-sigma
-  - ARIMA(AutoRegressive Integrated Moving Average)
+  - ARIMA(AutoRegressive Integrated Moving Average) : 예측 오차를 활용한 통계적 이상 탐지 방법
 
 **머신러닝 기반 이상탐지**
   - Isolation Forest (Regression Decision Tree)
