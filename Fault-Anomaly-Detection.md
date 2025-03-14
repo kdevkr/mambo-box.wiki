@@ -12,7 +12,7 @@
   - [ARIMA(AutoRegressive Integrated Moving Average)](https://medium.com/aimonks/anomaly-detection-for-time-series-analysis-eeecd6282f53) : 시계열 예측 오차를 활용한 통계적 이상 탐지 방법
 
 **머신러닝 기반 이상탐지**
-  - Isolation Forest (Regression Decision Tree)
+  - [Isolation Forest](https://medium.com/@corymaklin/isolation-forest-799fceacdda4) (Regression Decision Tree)
   - [One-Class SVM(Support Vector Machine)](https://scikit-learn.org/stable/modules/generated/sklearn.svm.OneClassSVM.html)
 
 **Clustering based Anomaly Detection**
