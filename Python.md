@@ -4,5 +4,13 @@
 - [Anaconda](https://www.anaconda.com/): 주피터 노트북 환경을 로컬에 실행하기 위한 프로그램
 - [pipenv](https://pipenv.pypa.io/en/latest/):
 - [Poetry: Python packaging and dependency management made easy](https://python-poetry.org/)
-- [Rye: a Hassle-Free Python Experience](https://rye.astral.sh/)
 - [uv: Python packaging in Rust](https://astral.sh/blog/uv)
+
+```sh
+# Install uv on macOS.
+$ curl -LsSf https://astral.sh/uv/install.sh | sh
+
+# Use a specific Python version in the current directory:
+$ uv python pin 3.12
+Pinned `.python-version` to `3.12`
+```
