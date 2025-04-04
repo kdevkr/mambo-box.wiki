@@ -4,6 +4,7 @@
 - [Anaconda](https://www.anaconda.com/): 주피터 노트북 환경을 로컬에 실행하기 위한 프로그램
 - [virtualenv, pip, venv, pyenv, pipenv...](https://stackoverflow.com/a/41573588)
 - [Poetry: Python packaging and dependency management made easy](https://python-poetry.org/)
+- PDM, Rye...
 - [uv: Python packaging in Rust](https://astral.sh/blog/uv)
 
 ```sh
