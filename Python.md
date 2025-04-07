@@ -15,3 +15,110 @@ $ curl -LsSf https://astral.sh/uv/install.sh | sh
 $ uv python pin 3.12
 Pinned `.python-version` to `3.12`
 ```
+
+## 파이썬 SQL
+
+```sh
+uv add databases aiosqlite sqlalchemy
+```
+
+- databases
+- aiosqlite
+- sqlalchemy
+
+db.py
+```py
+from databases import Database
+database = Database('sqlite+aiosqlite:///local.db')
+```
+
+models.py
+```py
+import sqlalchemy
+from sqlalchemy import MetaData, Table, Column, Integer, String, DateTime, Text
+
+engine = sqlalchemy.create_engine("sqlite:///local.db", echo=True)
+metadata = MetaData()
+metadata.create_all(engine)
+
+request_logs = Table(
+    "request_logs",
+    metadata,
+    Column("id", Integer, primary_key=True),
+    Column("method", String, nullable=False),
+    Column("path", String, nullable=False),
+    Column("request_headers", Text, nullable=False),
+    Column("request_params", Text, nullable=True),
+    Column("request_body", Text, nullable=True),
+    Column("client_ip", String, nullable=False),
+    Column("server_ip", String, nullable=False),
+    Column("response_status", Integer, nullable=False),
+    Column("response_headers", Text, nullable=False),
+    Column("response_body", Text, nullable=True),
+    Column("created_at", DateTime, server_default=sqlalchemy.text("CURRENT_TIMESTAMP")),
+)
+```
+
+main.py
+```py
+from fastapi import FastAPI, Request, Response
+from contextlib import asynccontextmanager
+from db import database
+from models import request_logs
+import json
+import socket
+
+server_ip = socket.gethostbyname(socket.gethostname())
+
+@asynccontextmanager
+async def lifespan(app: FastAPI):
+    await database.connect()
+    yield
+    await database.disconnect()
+
+
+app = FastAPI(lifespan=lifespan)
+
+
+@app.middleware("http")
+async def log_request(request: Request, call_next):
+    try:
+        request_params = await request.json()
+    except Exception:
+        request_params = dict(request.query_params)
+    request_body = await request.body()
+
+    response = await call_next(request)
+
+    chunks = []
+    async for chunk in response.body_iterator:
+        chunks.append(chunk)
+    response_body = b"".join(chunks)
+
+    log_data = {
+        "method": request.method,
+        "path": request.url.path,
+        "request_headers": json.dumps(dict(request.headers)),
+        "request_params": json.dumps(request_params),
+        "request_body": request_body.decode("utf-8", errors="ignore"),
+        "client_ip": request.client.host,
+        "server_ip": server_ip,
+        "response_status": response.status_code,
+        "response_headers": json.dumps(dict(response.headers)),
+        "response_body": response_body.decode("utf-8", errors="ignore"),
+    }
+
+    await database.execute(request_logs.insert().values(**log_data))
+
+    return Response(
+        content=response_body,
+        status_code=response.status_code,
+        headers=dict(response.headers),
+        media_type=response.media_type,
+    )
+
+
+@app.get("/")
+async def root():
+    return {"message": "Hello World"}
+```
