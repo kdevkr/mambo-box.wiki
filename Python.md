@@ -28,18 +28,21 @@ uv add databases aiosqlite sqlalchemy
 
 db.py
 ```py
+import sqlalchemy
+from sqlalchemy import MetaData
 from databases import Database
+
 database = Database('sqlite+aiosqlite:///local.db')
+engine = sqlalchemy.create_engine(str(database.url).replace("+aiosqlite", ''), echo=True)
+metadata = MetaData()
+metadata.create_all(engine)
 ```
 
 models.py
 ```py
 import sqlalchemy
-from sqlalchemy import MetaData, Table, Column, Integer, String, DateTime, Text
-
-engine = sqlalchemy.create_engine("sqlite:///local.db", echo=True)
-metadata = MetaData()
-metadata.create_all(engine)
+from sqlalchemy import Table, Column, Integer, String, DateTime, Text
+from db import metadata
 
 request_logs = Table(
     "request_logs",
@@ -57,6 +60,7 @@ request_logs = Table(
     Column("response_body", Text, nullable=True),
     Column("created_at", DateTime, server_default=sqlalchemy.text("CURRENT_TIMESTAMP")),
 )
+
 ```
 
 main.py
