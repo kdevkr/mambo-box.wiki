@@ -126,3 +126,26 @@ async def log_request(request: Request, call_next):
 async def root():
     return {"message": "Hello World"}
 ```
+
+db_async.py
+```py
+from sqlalchemy.ext.asyncio import create_async_engine, AsyncSession
+from sqlalchemy.orm import sessionmaker, declarative_base
+
+DB_URL = 'sqlite+aiosqlite:///local.db'
+
+Base = declarative_base()
+engine = create_async_engine(DB_URL, echo=True)
+SessionLocal = sessionmaker(
+    bind=engine,
+    autocommit=False,
+    autoflush=False,
+    expire_on_commit=False,
+    class_=AsyncSession,
+)
+
+
+async def init_db():
+    async with engine.connect() as conn:
+        await conn.run_sync(Base.metadata.create_all)  # NOTE: 동기적 호출
+```
