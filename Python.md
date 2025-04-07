@@ -149,3 +149,5 @@ async def init_db():
     async with engine.connect() as conn:
         await conn.run_sync(Base.metadata.create_all)  # NOTE: 동기적 호출
 ```
+
+테이블을 정의할 때는 databases를 이용할 수 없으므로 SQLAlchemy를 직접 사용해야한다. 다만, create_all 함수는 동기적 호출을 요구하므로 create_async_engine 와 sessionmaker 를 사용하는 코드를 굳이 작성할 필요는 없다.
