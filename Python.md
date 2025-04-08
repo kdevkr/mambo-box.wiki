@@ -16,6 +16,11 @@ $ uv python pin 3.12
 Pinned `.python-version` to `3.12`
 ```
 
+[Zsh autocompletion in mac](https://docs.astral.sh/uv/getting-started/installation/#shell-autocompletion)
+```sh
+$ echo 'eval "$(uv generate-shell-completion zsh)"' >> ~/.zshrc
+```
+
 ## 파이썬 SQL
 
 ```sh
