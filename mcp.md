@@ -190,7 +190,7 @@ For the full documentation, see the manual page for npx(1).
 
 ### spawn uvx ENOENT
 
-
+[Time MCP Server](https://github.com/modelcontextprotocol/servers/tree/main/src/time)는 Python SDK로 작성되어있는데 설치된 uv가 `/Users/USERNAME/.local/bin`에 있기 때문이며 `brew install uv`로 설치하거나 별도로 지정해주면 된다.
 
 ```sh
 2025-04-09T04:55:27.164Z [time] [info] Initializing server...
@@ -200,5 +200,15 @@ For the full documentation, see the manual page for npx(1).
 2025-04-09T04:55:27.188Z [time] [info] Client transport closed
 2025-04-09T04:55:27.189Z [time] [info] Server transport closed unexpectedly, this is likely due to the process exiting early. If you are developing this MCP server you can add output to stderr (i.e. `console.error('...')` in JavaScript, `print('...', file=sys.stderr)` in python) and it will appear in this log.
 2025-04-09T04:55:27.189Z [time] [error] Server disconnected. For troubleshooting guidance, please visit our [debugging documentation](https://modelcontextprotocol.io/docs/tools/debugging) {"context":"connection"}
+```
+```json
+{
+  "mcpServers": {
+    "time": {
+      "command": "/Users/USERNAME/.local/bin/uvx",
+      "args": ["mcp-server-time", "--local-timezone=Asia/Seoul"]
+    }
+  }
+}
 ```
 
