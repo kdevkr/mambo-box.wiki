@@ -12,7 +12,7 @@
 
 `C:\Users\Mambo\AppData\Roaming\Claude\calude_desktop_config.json`
 
-## Issue npx with nvm
+## MCP 서버 설정 트러블슈팅
 
 ### command not found: /Users/eip/Desktop
 
@@ -186,5 +186,19 @@ For the full documentation, see the manual page for npx(1).
 2025-04-09T04:52:11.741Z [sequential-thinking] [info] Client transport closed
 2025-04-09T04:52:11.742Z [sequential-thinking] [info] Server transport closed unexpectedly, this is likely due to the process exiting early. If you are developing this MCP server you can add output to stderr (i.e. `console.error('...')` in JavaScript, `print('...', file=sys.stderr)` in python) and it will appear in this log.
 2025-04-09T04:52:11.742Z [sequential-thinking] [error] Server disconnected. For troubleshooting guidance, please visit our [debugging documentation](https://modelcontextprotocol.io/docs/tools/debugging) {"context":"connection"}
+```
+
+### spawn uvx ENOENT
+
+
+
+```sh
+2025-04-09T04:55:27.164Z [time] [info] Initializing server...
+2025-04-09T04:55:27.186Z [time] [error] spawn uvx ENOENT {"context":"connection","stack":"Error: spawn uvx ENOENT\n    at ChildProcess._handle.onexit (node:internal/child_process:285:19)\n    at onErrorNT (node:internal/child_process:483:16)\n    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)"}
+2025-04-09T04:55:27.187Z [time] [error] spawn uvx ENOENT {"stack":"Error: spawn uvx ENOENT\n    at ChildProcess._handle.onexit (node:internal/child_process:285:19)\n    at onErrorNT (node:internal/child_process:483:16)\n    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)"}
+2025-04-09T04:55:27.188Z [time] [info] Server transport closed
+2025-04-09T04:55:27.188Z [time] [info] Client transport closed
+2025-04-09T04:55:27.189Z [time] [info] Server transport closed unexpectedly, this is likely due to the process exiting early. If you are developing this MCP server you can add output to stderr (i.e. `console.error('...')` in JavaScript, `print('...', file=sys.stderr)` in python) and it will appear in this log.
+2025-04-09T04:55:27.189Z [time] [error] Server disconnected. For troubleshooting guidance, please visit our [debugging documentation](https://modelcontextprotocol.io/docs/tools/debugging) {"context":"connection"}
 ```
 
