@@ -119,6 +119,8 @@ npx-for-mcp 를 사용했는데 server-redis 에서는 그대로 오류가 발�
 
 ### ls: /.nvm/versions/node: No such file or directory
 
+[@modelcontextprotocol/server-gdrive](https://github.com/modelcontextprotocol/servers/tree/main/src/gdrive)의 경우도 
+
 ```sh
 ls: /.nvm/versions/node: No such file or directory
 
@@ -155,7 +157,7 @@ Options:
                          be affected.                                  [boolean]
   --npm                  npm binary to use for internal operations.
                                                               [string] [default:
-  "/Users/eip/.nvm/versions/node/v12.22.12/lib/node_modules/npm/bin/npm-cli.js"]
+  "/Users/USERNAME/.nvm/versions/node/v12.22.12/lib/node_modules/npm/bin/npm-cli.js"]
   --node-arg, -n         Extra node argument when calling a node binary.[string]
   --version, -v          Show version number                           [boolean]
   --help, -h             Show help                                     [boolean]
@@ -166,16 +168,15 @@ For the full documentation, see the manual page for npx(1).
 {
   "mcpServers": {
     "gdrive": {
-      "command": "/Users/eip/.nvm/versions/node/v22.14.0/bin/node",
+      "command": "/Users/USERNAME/.nvm/versions/node/v22.14.0/bin/node",
       "args": [
-        "/Users/eip/.nvm/versions/node/v22.14.0/bin/mcp-server-gdrive"
+        "/Users/USERNAME/.nvm/versions/node/v22.14.0/bin/mcp-server-gdrive"
       ],
       "env": {
-        "GDRIVE_CREDENTIALS_PATH": "/Users/eip/mambo/mcp-servers/.gdrive-server-credentials.json"
+        "GDRIVE_CREDENTIALS_PATH": "/Users/USERNAME/servers/.gdrive-server-credentials.json"
       }
     }
   }
 }
-
 ```
 
