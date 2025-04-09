@@ -67,3 +67,17 @@
   }
 }
 ```
+
+## Issue npx with nvm
+
+- nvm 을 사용하여 노드 버전을 관리하는 경우 Claude Desktop 에서 사용하는 노드 버전이 다른 문제가 발생함.
+- `/usr/local/bin/npx-for-mcp` 를 만들어서 nvm 으로 설치된 노드 버전을 사용하도록 설정 가능
+
+```sh
+#!/usr/bin/env bash
+NODE_VERSIONS_DIR="$HOME/.nvm/versions/node"
+LATEST_NODE_VERSION=$(ls -v "$NODE_VERSIONS_DIR" | grep "^v" | sort -V | tail -n 1)
+export PATH="$NODE_VERSIONS_DIR/$LATEST_NODE_VERSION/bin:$PATH"
+exec npx "$@"
+```
+
