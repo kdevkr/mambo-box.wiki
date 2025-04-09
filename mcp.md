@@ -12,73 +12,30 @@
 
 `C:\Users\Mambo\AppData\Roaming\Claude\calude_desktop_config.json`
 
-#### Claude Desktop with Filesystem
-```
-{
-  "mcpServers": {
-    "filesystem": {
-      "command": "npx",
-      "args": [
-        "-y",
-        "@modelcontextprotocol/server-filesystem",
-        "/Users/Mambo/Desktop",
-        "/Users/Mambo/git"
-      ]
-    }
-  }
-}
-```
-
-### Claude Desktop with Github
-```json
-{
-  "mcpServers": {
-    "github": {
-      "command": "docker",
-      "args": [
-        "run",
-        "-i",
-        "--rm",
-        "-e",
-        "GITHUB_PERSONAL_ACCESS_TOKEN",
-        "ghcr.io/github/github-mcp-server"
-      ],
-      "env": {
-        "GITHUB_PERSONAL_ACCESS_TOKEN": "<GitHub Personal Access Token>"
-      }
-    }
-  }
-}
-```
-
-#### Claude Desktop with Google Drive
-```json
-
-```
-
-#### Claude Desktop with Intellij IDEA
-```json
-{
-  "mcpServers": {
-    "jetbrains": {
-      "command": "npx",
-      "args": ["-y", "@jetbrains/mcp-proxy"]
-    }
-  }
-}
-```
-
 ## Issue npx with nvm
+
+### command not found: /Users/eip/Desktop
+
+
 
 - nvm 을 사용하여 노드 버전을 관리하는 경우 Claude Desktop 에서 사용하는 노드 버전이 다른 문제가 발생함.
 - [servers#64](https://github.com/modelcontextprotocol/servers/issues/64#issuecomment-2773335705)를 참고하면 `/usr/local/bin/npx-for-mcp` 를 만들어서 nvm 으로 설치된 노드 버전을 사용하도록 설정 가능
 
-```sh
-#!/usr/bin/env bash
-NODE_VERSIONS_DIR="$HOME/.nvm/versions/node"
-LATEST_NODE_VERSION=$(ls -v "$NODE_VERSIONS_DIR" | grep "^v" | sort -V | tail -n 1)
-export PATH="$NODE_VERSIONS_DIR/$LATEST_NODE_VERSION/bin:$PATH"
-exec npx "$@"
+```json
+{
+  "mcpServers": {
+    "filesystem": {
+      "command": "npx-for-mcp",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "/Users/USERNAME/Desktop",
+        "/Users/USERNAME/Documents",
+        "/Users/USERNAME/Downloads"
+      ]
+    },
+  }
+}
 ```
 
 ### import: command not found
