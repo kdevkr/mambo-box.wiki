@@ -212,3 +212,10 @@ For the full documentation, see the manual page for npx(1).
 }
 ```
 
+### Github MCP failed with PAT
+
+ref: [github-mcp-server#153](https://github.com/github/github-mcp-server/issues/153)
+
+위 이슈처럼 Fine-grained PAT를 사용하는 경우 전체 액세스 권한을 부여해도 조직 리파지토리에 접근할 수 없었다. 아래 이미지와 같이 조직에서 액세스 토큰 사용에 대한 권한을 제한된 부분은 없는 상태이다. 
+
+![image](https://github.com/user-attachments/assets/794fc931-b3de-451d-b1af-4addfb0b4d61)
