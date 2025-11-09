@@ -12,3 +12,9 @@
 2. 개인정보 수집을 위한 본인인증(휴대폰 또는 간편인증)
 3. 아이디 및 비밀번호 입력
 4. 회원가입 완료
+
+## 참고자료
+
+- [주민번호 대체수단](https://identity.kisa.or.kr/web/main/contents/M010-02)
+- [본인확인기관 현황](https://identity.kisa.or.kr/web/main/contents/M010-03)
+- [연계정보(CI)란](https://blog.naver.com/n_privacy/223397387470)
