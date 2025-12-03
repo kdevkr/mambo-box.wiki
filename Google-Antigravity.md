@@ -7,4 +7,5 @@ https://antigravity.google/
   - Workflows
 - Agent Manager
   - [Google Antigravity가 간접 프롬프트 인젝션 공격을 통해 데이터를 유출함](https://www.promptarmor.com/resources/google-antigravity-exfiltrates-data)
+  - [Google Antigravity 에이전트가 D 드라이브 전체를 삭제했어요](https://old.reddit.com/r/google_antigravity/comments/1p82or6/google_antigravity_just_deleted_the_contents_of/)
   - vs [Jules](https://jules.google/)?
