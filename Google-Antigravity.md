@@ -5,3 +5,6 @@ https://antigravity.google/
 - Customizations (.agent folder)
   - Rules
   - Workflows
+- Agent Manager
+  - [Google Antigravity가 간접 프롬프트 인젝션 공격을 통해 데이터를 유출함](https://www.promptarmor.com/resources/google-antigravity-exfiltrates-data)
+  - vs [Jules](https://jules.google/)?
