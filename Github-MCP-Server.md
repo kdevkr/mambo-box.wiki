@@ -29,3 +29,5 @@ Use classic token in Organization
   }
 }
 ```
+
+- https://discuss.ai.google.dev/t/bug-mcp-servers-crash-with-executable-file-not-found-in-path-when-antigravity-is-launched-via-macos-gui/138495
