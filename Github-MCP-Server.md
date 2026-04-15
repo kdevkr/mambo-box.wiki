@@ -1,3 +1,7 @@
+## Don't use Fine-grained PAT
+
+Use classic token in Organization
+
 ## Error: exec: "docker": executable file not found in $PATH
 
 ```sh
