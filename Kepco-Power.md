@@ -16,6 +16,7 @@
 ## /auth/touCustCheck.do
 TOU 요금제 고객 여부
 
+# 스마트 뷰
 ## /rm/getRM0201.do
 - TOU: false (Time of use)
 
