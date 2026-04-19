@@ -29,7 +29,7 @@ TOU 요금제 고객 여부
 - selectType(all)
 
 ### /rs/rs0201_chart.do
-
+- 시간대별 (사용량,CO2...) 차트
 
 ### /re/re0202_list.do
 - NEEDLE_TYPE(MONTH, NEEDLE)
