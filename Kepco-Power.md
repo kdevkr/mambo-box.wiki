@@ -5,10 +5,13 @@
 
 ## /auth/usercustno_list.do
 - 사용자 고객번호 목록
+- CUSTNO (한전고객번호)
+- CNTR_KND_CD (계약 종류 코드)
+- MAIN_CUST_YN (대표 고객번호 여부)
 
 ## /ess/essCust.do
 - CUSTNO (usercustno_list.do 의 CUSTNO)
-- ESS 설치 요금혜택 고객
+- ESS 설치 요금혜택 고객 여
 
 ## /auth/touCustCheck.do
 TOU 요금제 고객 여부
