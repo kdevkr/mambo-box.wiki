@@ -1,7 +1,7 @@
 # https://pp.kepco.co.kr/ 파워플래너 분석
 
 ## /auth/getAmigo.do
-- useAmigoYn
+- useAmigoYn (AMI 설치 고객)
 
 ## /ess/essCust.do
 
