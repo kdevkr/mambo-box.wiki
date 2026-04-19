@@ -21,12 +21,23 @@ TOU 요금제 고객 여부
 ### /rm/getRM0201.do
 - TOU: false (Time of use)
 
+## 전기사용량
+
+### /rs/rs0201_list.do
+- SELECT_DT
+- TIME_TYPE(1)
+- selectType(all)
+
+### /rs/rs0201_chart.do
+
+
 ### /re/re0202_list.do
 - NEEDLE_TYPE(MONTH, NEEDLE)
 - SELECT_MONTH
-- selectType
+- selectType(all)
 
-### /rs/rs0201_chart.do
+### /rs/rs0202_chart.do
+- 일별 (사용량,CO2...) 차트
 
 ### /rs/rs0204_chart.do
 
