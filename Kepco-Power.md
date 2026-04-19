@@ -22,6 +22,9 @@ TOU 요금제 고객 여부
 - TOU: false (Time of use)
 
 ### /re/re0202_list.do
+- NEEDLE_TYPE(MONTH, NEEDLE)
+- SELECT_MONTH
+- selectType
 
 ### /rs/rs0201_chart.do
 
