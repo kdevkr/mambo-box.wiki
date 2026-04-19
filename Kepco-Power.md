@@ -8,6 +8,7 @@
 ## /auth/usercustno_list.do
 
 ## /auth/touCustCheck.do
+TOU 요금제 고객 여부
 
 ## /rm/getRM0201.do
 - TOU: false (Time of use)
