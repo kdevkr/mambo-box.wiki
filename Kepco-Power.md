@@ -1,0 +1,21 @@
+# https://pp.kepco.co.kr/ 파워플래너 분석
+
+## /auth/getAmigo.do
+- useAmigoYn
+
+## /ess/essCust.do
+
+## /auth/usercustno_list.do
+
+## /auth/touCustCheck.do
+
+## /rm/getRM0201.do
+- TOU: false (Time of use)
+
+## /re/re0202_list.do
+
+## /rs/rs0201_chart.do
+
+## /rs/rs0204_chart.do
+
+## /cc/cc0201Info.do
