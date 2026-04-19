@@ -3,9 +3,11 @@
 ## /auth/getAmigo.do
 - useAmigoYn (AMI 설치 고객)
 
-## /ess/essCust.do
-
 ## /auth/usercustno_list.do
+- 사용자 고객번호 목록
+
+## /ess/essCust.do
+- CUSTNO (usercustno_list.do 의 CUSTNO)
 
 ## /auth/touCustCheck.do
 TOU 요금제 고객 여부
