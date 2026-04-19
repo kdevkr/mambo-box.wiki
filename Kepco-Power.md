@@ -8,6 +8,7 @@
 
 ## /ess/essCust.do
 - CUSTNO (usercustno_list.do 의 CUSTNO)
+- ESS 설치 요금혜택 고객
 
 ## /auth/touCustCheck.do
 TOU 요금제 고객 여부
