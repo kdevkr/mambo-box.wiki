@@ -85,5 +85,7 @@ public class WebSocketAuthInterceptor implements ChannelInterceptor {
             .filter(token -> StringUtils.isNotBlank(token) && !"null".equalsIgnoreCase(token));
     }
 }
-
 ```
+
+- StompEndpointRegistry 에 등록하는 HandshakeInterceptor 는 쿠키로 보내야만 인증이 가능
+- ChannelRegistration 에 등록하는 ChannelInterceptor 는 STOMP의 CONNECT 프레임이 전송되는 시점에 동작
