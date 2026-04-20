@@ -67,6 +67,16 @@ TOU 요금제 고객 여부
 - MAXLOAD_USEKWH_BILL (최대부하요금)
 - MLOAD_USEKWH_BILL (중부하요금)
 
+### /mb/mb0201_list.do
+- 월별 사용량 및 요금
+- BASE_BILL (기본요금)
+- F_AP_QT (사용량)
+- KWHBILL (사용량요금)
+- REQ_AMT (전기요금)
+- WHM_LLOAD_USEKWH (경부하 사용량)
+- WHM_MAXLOAD_USEKWH (최대부하 사용량)
+- WHM_MLOAD_USEKWH (중간부하 사용량)
+
 
 
 
