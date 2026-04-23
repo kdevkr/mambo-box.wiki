@@ -24,6 +24,7 @@ rtk init -g
   },
 }
 
+# 안티그래비티용 에이전트 설치 시 현재 프로젝트 경로에 만들어지므로 글로벌 지침 경로로 이동
 rtk init --agent antigravity
 mv .agents/rules/antigravity-rtk-rules.md ~/.gemini/antigravity/rules/antigravity-rtk-rules.md
 ```
