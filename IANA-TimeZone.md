@@ -17,4 +17,5 @@ ORDER BY name;
 ### Linux support timezones
 ```sh
 timedatectl list-timezones
+ls /usr/share/zoneinfo # file based
 ```
