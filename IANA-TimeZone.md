@@ -5,3 +5,11 @@ https://timeapi.io/documentation/iana-timezones
 - 예: Asia/Seoul, Aisa/Tokyo, America/New_York, Europe/Paris
 - UTC Offset: 협정 세계시(UTC)를 기준으로 특정 지역의 표준시가 얼마나 앞서거나 뒤쳐져 있는지를 나타내는 시간 차이
 - ISO 8601: 날짜와 시간을 표기하는 국제 표준 형식
+
+
+### PostgreSQL support timezones
+```sql
+SELECT name, abbrev, utc_offset, is_dst
+FROM pg_timezone_names
+ORDER BY name;
+```
