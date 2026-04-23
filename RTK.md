@@ -25,4 +25,5 @@ rtk init -g
 }
 
 rtk init --agent antigravity
+mv .agents/rules/antigravity-rtk-rules.md ~/.gemini/antigravity/rules/antigravity-rtk-rules.md
 ```
