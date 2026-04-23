@@ -1,6 +1,6 @@
 > https://news.hada.io/topic?id=28245
 
-```
+```sh
 brew install rtk
 rtk init -g
 
