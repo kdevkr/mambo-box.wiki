@@ -13,3 +13,8 @@ SELECT name, abbrev, utc_offset, is_dst
 FROM pg_timezone_names
 ORDER BY name;
 ```
+
+### Linux support timezones
+```sh
+timedatectl list-timezones
+```
