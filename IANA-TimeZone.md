@@ -24,3 +24,9 @@ ORDER BY name;
 timedatectl list-timezones
 ls /usr/share/zoneinfo # file based
 ```
+
+### Python support timezones
+```py
+import zoneinfo
+tz_list = sorted(zoneinfo.available_timezones())
+```
