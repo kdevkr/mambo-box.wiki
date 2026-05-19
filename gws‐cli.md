@@ -12,6 +12,21 @@ cd google-cloud-sdk
 ❯ gcloud init
 Welcome! This command will take you through the configuration of gcloud.
 
+❯ gcloud auth list
+
+  Credentialed Accounts
+ACTIVE  ACCOUNT
+*       mambo@xxx.com
+
+To set the active account, run:
+    $ gcloud config set account `ACCOUNT`
+
+❯ gcloud config list
+[core]
+account = mambo@xxx.com
+disable_usage_reporting = True
+project = xxx
+
 ❯ gws auth setup
 Run `gws auth login` now? [Y/n]: y
 {
