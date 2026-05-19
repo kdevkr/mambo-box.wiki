@@ -3,9 +3,8 @@
 ```sh
 brew install googleworkspace-cli
 
-# https://docs.cloud.google.com/sdk/docs/install-sdk?hl=ko
-cd google-cloud-sdk
-./install.sh
+# https://docs.cloud.google.com/sdk/docs/downloads-homebrew?hl=ko
+brew install gcloud-cli
 ```
 
 ## Google Cloud Setup
