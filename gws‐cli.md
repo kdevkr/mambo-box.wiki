@@ -1,4 +1,11 @@
+> https://github.com/googleworkspace/cli
+> https://docs.cloud.google.com/sdk/docs/install-sdk?hl=ko
+
+```sh
+brew install googleworkspace-cli
 ```
+
+```sh
 ❯ gcloud init
 Welcome! This command will take you through the configuration of gcloud.
 
