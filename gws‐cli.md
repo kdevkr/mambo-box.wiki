@@ -5,6 +5,7 @@ brew install googleworkspace-cli
 
 # https://docs.cloud.google.com/sdk/docs/downloads-homebrew?hl=ko
 brew install gcloud-cli
+🍺  gcloud-cli was successfully installed!
 ```
 
 ## Google Cloud Setup
