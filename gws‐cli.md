@@ -8,6 +8,7 @@ cd google-cloud-sdk
 ./install.sh
 ```
 
+## Google Cloud Setup
 ```sh
 ❯ gcloud init
 Welcome! This command will take you through the configuration of gcloud.
@@ -26,7 +27,10 @@ To set the active account, run:
 account = mambo@xxx.com
 disable_usage_reporting = True
 project = xxx
+```
 
+## Google Workspace CLI Setup
+```sh
 ❯ gws auth setup
 Run `gws auth login` now? [Y/n]: y
 {
