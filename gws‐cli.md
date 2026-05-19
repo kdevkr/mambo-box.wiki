@@ -72,3 +72,8 @@ Using keyring backend: keyring
   "status": "success"
 }
 ```
+
+## Google Chat API Configured 요구
+```sh
+gws auth login --scopes="https://www.googleapis.com/auth/chat.messages.create,https://www.googleapis.com/auth/chat.spaces,https://www.googleapis.com/auth/chat.spaces.readonly,https://www.googleapis.com/auth/chat.messages,https://www.googleapis.com/auth/chat.messages.readonly"
+```
