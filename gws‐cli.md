@@ -1,4 +1,7 @@
 ```
+❯ gcloud init
+Welcome! This command will take you through the configuration of gcloud.
+
 ❯ gws auth setup
 Run `gws auth login` now? [Y/n]: y
 {
