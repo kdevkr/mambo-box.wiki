@@ -1,8 +1,11 @@
-> https://github.com/googleworkspace/cli
+> https://github.com/googleworkspace/cli  
 > https://docs.cloud.google.com/sdk/docs/install-sdk?hl=ko
 
 ```sh
 brew install googleworkspace-cli
+
+cd google-cloud-sdk
+./install.sh
 ```
 
 ```sh
