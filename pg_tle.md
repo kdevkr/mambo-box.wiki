@@ -21,4 +21,4 @@ CREATE EXTENSION pgtle;
   Hint: The extension must first be installed on the system where PostgreSQL is running.
 ```
 - `shared_preload_libraries` 파라미터에 `pgtle` 추가 필요
-- AWS Aurora DB 재실행
+- AWS Aurora DB 재시작 후 `rds_superuser` 권한을 가진 관리자 계정(postgres)으로 확장을 생성
