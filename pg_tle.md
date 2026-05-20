@@ -8,3 +8,15 @@ PostgreSQL 에서 제공하는 TLE 를 사용하여 확장을 설치하는 `pg_t
 
 - `timescaledb` 확장 설치는 불가능
 - [`pgmq`](https://github.com/pgmq/pgmq) 확장 설치 가능 (`pgtle.install_extension()` 함수로 [`pgmq.sql`](https://github.com/pgmq/pgmq/blob/main/pgmq-extension/sql/pgmq.sql) 호출)
+
+```sql
+SHOW rds.extensions;
+SELECT * FROM pg_available_extensions;
+SELECT * FROM pgtle.available_extensions();
+
+CREATE EXTENSION pgtle;
+[0A000] ERROR: extension "pgtle" is not available
+  Detail: Could not open extension control file "/rdsdbbin_1/aurora-16.11.16.11.2.1042.0/share/postgresql/extension/pgtle.control": No such file or directory.
+  Hint: The extension must first be installed on the system where PostgreSQL is running.
+```
+- `shared_preload_libraries` 파라미터에 `pgtle` 추가 필요
