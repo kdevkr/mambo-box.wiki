@@ -7,4 +7,4 @@
 PostgreSQL 에서 제공하는 TLE 를 사용하여 확장을 설치하는 `pg_tle` 를 지원
 
 - `timescaledb` 확장 설치는 불가능
-- `pgmq` 확장 설치 가능 (`pgtle.install_extension()` 함수로 [`pgmq.sql`](https://github.com/pgmq/pgmq/tree/main/pgmq-extension/sql) 호출)
+- [`pgmq`](https://github.com/pgmq/pgmq) 확장 설치 가능 (`pgtle.install_extension()` 함수로 [`pgmq.sql`](https://github.com/pgmq/pgmq/blob/main/pgmq-extension/sql/pgmq.sql) 호출)
