@@ -22,3 +22,5 @@ CREATE EXTENSION pgtle;
 ```
 - `shared_preload_libraries` 파라미터에 `pgtle` 추가 필요
 - AWS Aurora DB 재시작 후 `rds_superuser` 권한을 가진 관리자 계정(postgres)으로 확장을 생성
+
+<img width="1248" height="354" alt="image" src="https://github.com/user-attachments/assets/2429cf9e-9163-48d8-a80c-0db7ac2c66a0" />
