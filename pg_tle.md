@@ -5,3 +5,6 @@
 - [Amazon RDS for PostgreSQL에서 암호 정책을 생성하려면 어떻게 해야 합니까?](https://repost.aws/ko/knowledge-center/rds-postgresql-password-policy)
 
 PostgreSQL 에서 제공하는 TLE 를 사용하여 확장을 설치하는 `pg_tle` 를 지원
+
+- `timescaledb` 확장 설치는 불가능
+- `pgmq` 확장 설치 가능
