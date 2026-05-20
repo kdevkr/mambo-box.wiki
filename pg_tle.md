@@ -20,3 +20,4 @@ CREATE EXTENSION pgtle;
   Hint: The extension must first be installed on the system where PostgreSQL is running.
 ```
 - `shared_preload_libraries` 파라미터에 `pgtle` 추가 필요
+- AWS Aurora DB 재실행
