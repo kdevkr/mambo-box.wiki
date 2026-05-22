@@ -1,6 +1,8 @@
 > https://aws.amazon.com/ko/blogs/korea/the-aws-mcp-server-is-now-generally-available/. 
 > https://docs.aws.amazon.com/agent-toolkit/latest/userguide/getting-started-aws-mcp-server.html#mcp-set-up-process
 
+https://github.com/aws/agent-toolkit-for-aws
+
 ```sh
 ❯ claude mcp add-json aws-mcp --scope user \
    '{"command":"uvx","args":["mcp-proxy-for-aws@latest","https://aws-mcp.us-east-1.api.aws/mcp","--metadata","AWS_REGION=ap-northeast-2"]}'
