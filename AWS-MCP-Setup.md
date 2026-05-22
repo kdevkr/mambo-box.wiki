@@ -11,4 +11,4 @@ Added stdio MCP server aws-mcp to user config
 - US East (N. Virginia) – us-east-1: https://aws-mcp.us-east-1.api.aws/mcp
 - Europe (Frankfurt) – eu-central-1: https://aws-mcp.eu-central-1.api.aws/mcp
 
-위 리전에서 동작하므로 AWS_REGION 메타데이터 파라미터를 반드시 서울 리전으로 지정해야한다.
+위 리전에서 동작하므로 AWS_REGION 메타데이터 파라미터를 반드시 서울(ap-northeast-2) 리전으로 지정해야한다.
