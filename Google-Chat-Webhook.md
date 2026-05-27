@@ -4,6 +4,7 @@
 
  Webhook URL 형식 : `https://chat.googleapis.com/v1/spaces/{SPACE}/messages?key=...&token=...`
 
-- SPACE: 스페이스 아이디
-- key : 웹훅 식별자
-- token: 웹훅 인증 토큰
+- `SPACE`: 스페이스 아이디
+- `key`: 웹훅 식별자
+- `token`: 웹훅 인증 토큰
+
