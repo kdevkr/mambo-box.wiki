@@ -1,3 +1,4 @@
 - VPP, Virtual Power Plant
 - DSO, Distribution System Operator
 - **DSO-MD, Distribution System Operator-Market & Dispatch**
+- Flexible Resources: ESS, PV, DR, V2G...
