@@ -1,0 +1,3 @@
+- VPP, Virtual Power Plant
+- DSO, Distribution System Operator
+- **DSO-MD, Distribution System Operator-Market & Dispatch**
