@@ -25,4 +25,6 @@ Installing Chrome...
   192/192 MB (100%)
 ✓ Chrome 151.0.7922.34 installed successfully
   Location: C:\Users\Mambo\.agent-browser\browsers\chrome-151.0.7922.34
+
+❯ npx skills add https://github.com/vercel-labs/agent-browser --skill agent-browser
 ```
