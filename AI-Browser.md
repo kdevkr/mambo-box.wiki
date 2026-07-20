@@ -1,0 +1,2 @@
+- [playwright-cli](https://playwright.dev/agent-cli/introduction)
+- [agent-browser](https://agent-browser.dev/)
