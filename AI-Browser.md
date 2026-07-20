@@ -5,6 +5,9 @@
 
 ❯ playwright-cli -v
 0.1.14
+
+# npx skills add https://github.com/microsoft/playwright-cli --skill playwright-cli
+❯ playwright-cli install --skills
 ```
 
 ## [agent-browser](https://agent-browser.dev/)
