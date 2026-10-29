@@ -29,7 +29,6 @@ Installing Chrome...
 ❯ npx skills add https://github.com/vercel-labs/agent-browser --skill agent-browser
 ```
 
-```md
 # AI 에이전트 브라우저 도구 선택 지침
 
 AI 코딩 에이전트(Claude Code, Codex, Cursor 등)가 브라우저 작업을 할 때 용도에 맞는 도구를 고르게 하는 지침이다. `CLAUDE.md`나 `AGENTS.md`에 넣어 쓴다. 이 지침은 개별 스킬 설명보다 우선하고, 사용자가 도구를 직접 지정하면 그 도구를 쓴다.
@@ -91,4 +90,4 @@ agent-browser install
 - `chrome-devtools`: MCP 서버로 `npx chrome-devtools-mcp@latest` 등록
 - `k6`: https://k6.io/docs/get-started/installation/
 - ego-lite: https://github.com/citrolabs/ego-lite (Windows, macOS)
-```
+
