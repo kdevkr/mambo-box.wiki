@@ -4,6 +4,7 @@ Pi 기반 에이전틱 IDE
 
 - 한국어 공식 미지원 ㅡ [en.json](https://github.com/JetBrains/thinkrail/blob/main/packages/locales/en.json) 를 번역
 - [git-worktree](https://git-scm.com/docs/git-worktree) 기반 작업 공간
+- Claude Code, ChatGPT 구독 지원 (Antigravity 미지원)
 
 #### 한국어 설치
 
