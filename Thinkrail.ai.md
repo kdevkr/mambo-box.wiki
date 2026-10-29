@@ -5,6 +5,7 @@ Pi 기반 에이전틱 IDE
 - 한국어 공식 미지원 ㅡ [en.json](https://github.com/JetBrains/thinkrail/blob/main/packages/locales/en.json) 를 번역
 - [git-worktree](https://git-scm.com/docs/git-worktree) 기반 작업 공간
 - Claude Code, ChatGPT 구독 지원 (Antigravity 미지원)
+- Nerd Font 미설치
 
 #### 한국어 설치
 
@@ -60,3 +61,5 @@ Pi 기반 에이전틱 IDE
 - ThinkRail의 Settings → Language에서 한국어를 선택하는 방법
 - 실제 앱 화면에서 확인하지 못했다면 그 사실을 명확히 적어.
 ```
+
+<img width="455" height="246" alt="image" src="https://github.com/user-attachments/assets/40b1b09a-e8a8-47a6-b851-94e3f240180e" />
